@@ -1,0 +1,32 @@
+[
+  {
+    "source": "corrected_models.py",
+    "sha256": "3ea7d69ca3d59fcb678bc64b85f793fd16e9a0b741a1df630341eca910aa072f",
+    "included": "Only selected classes/components; no trainer, dataset, baseline or checkpoint"
+  },
+  {
+    "source": "model.py",
+    "sha256": "7bbb6dab1301ac50a7fb1e7538415825ec465143c8d09b46b2561f06fab6855f",
+    "included": "Only selected classes/components; no trainer, dataset, baseline or checkpoint"
+  },
+  {
+    "source": "encoders.py",
+    "sha256": "ab6add9b3f4ffaa6942af3b618206a9bc1c9bb18d86460c511721f6fccc0a918",
+    "included": "Only selected classes/components; no trainer, dataset, baseline or checkpoint"
+  },
+  {
+    "source": "relation_transformer.py",
+    "sha256": "5b0ab437fe0eca87203563e3bc7dd28db0c3271b7cb6222d020c76ec99c6eb92",
+    "included": "Only selected classes/components; no trainer, dataset, baseline or checkpoint"
+  },
+  {
+    "source": "gauge.py",
+    "sha256": "dd79d2428d062d47c51203f8d717a679f2c38c0927e5add142c9db7977603d4a",
+    "included": "Only selected classes/components; no trainer, dataset, baseline or checkpoint"
+  },
+  {
+    "source": "final_invgeom_runner.py",
+    "sha256": "2c0b1544c0b6b6ad765c6a59c214d385da904fba641bfc02248e5113e4b8d126",
+    "included": "Only selected classes/components; no trainer, dataset, baseline or checkpoint"
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "name": "gauge_context_meanmax_globalattr_invgeom",
+  "implementation": "model.gauge_brep.make_model(num_classes, task)",
+  "num_classes": "dataset-dependent output dimension",
+  "vision": true,
+  "local_uv": true,
+  "use_face_feat": true,
+  "backbone": "ri_brt",
+  "gauge_uv": true,
+  "gauge_pool": "mean",
+  "surface_encoder": "ContextOrbitMeanMaxEncoder",
+  "transformer_layers": 4,
+  "transformer_hidden": 128,
+  "transformer_heads": 4,
+  "use_topo_bias": true,
+  "use_vis_bias": true,
+  "use_joint_bias": true,
+  "use_geom_bias": true,
+  "graph_pool": "max_avg",
+  "relation_bias_init": "local",
+  "dropout": 0.1,
+  "view_dropout": 0.0,
+  "token_dropout": 0.0,
+  "training_epochs": 64,
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "selection": "Validation-based selection; dataset-specific rules are described in the manuscript.",
+  "parameter_count_tmcad": 1432486,
+  "source": "Frozen classification and segmentation factories used in the experiments",
+  "source_snapshot": "2026-10-24",
+  "model_class_source_sha256": "3ea7d69ca3d59fcb678bc64b85f793fd16e9a0b741a1df630341eca910aa072f",
+  "relation_transformer_source_sha256": "5b0ab437fe0eca87203563e3bc7dd28db0c3271b7cb6222d020c76ec99c6eb92",
+  "ribrt_encoders_sha256": "ab6add9b3f4ffaa6942af3b618206a9bc1c9bb18d86460c511721f6fccc0a918",
+  "ribrt_gauge_sha256": "dd79d2428d062d47c51203f8d717a679f2c38c0927e5add142c9db7977603d4a",
+  "ribrt_relation_transformer_sha256": "5b0ab437fe0eca87203563e3bc7dd28db0c3271b7cb6222d020c76ec99c6eb92",
+  "tasks": {
+    "SolidLetters": [
+      26,
+      "classification"
+    ],
+    "TMCAD": [
+      10,
+      "classification"
+    ],
+    "Fusion360 Gallery": [
+      8,
+      "segmentation"
+    ],
+    "MFCAD++": [
+      25,
+      "segmentation"
+    ],
+    "MFInstSeg": [
+      25,
+      "segmentation"
+    ]
+  },
+  "initialization": "Same original constructor order and discarded surface initialization; numerical parity checked separately",
+  "training": "64 epochs, five seeds; dataset-specific optimizer records remain with the runs"
+}

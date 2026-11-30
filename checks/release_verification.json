@@ -1,0 +1,75 @@
+{
+  "architecture": "gauge_context_meanmax_globalattr_invgeom",
+  "scope": "synthetic CPU FP32 verification",
+  "versions": {
+    "python": "3.10.8",
+    "torch": "2.0.1+cu118",
+    "dgl": "2.0.0",
+    "numpy": "1.26.4",
+    "scipy": "1.15.2"
+  },
+  "models": [
+    {
+      "task": "classification",
+      "classes": 26,
+      "parameters": 1436614,
+      "shape": [
+        2,
+        26
+      ],
+      "max_logit_errors": {
+        "canonical": 0.0,
+        "d4": 3.2782554626464844e-07,
+        "so3": 3.8743019104003906e-07,
+        "mixed": 3.8743019104003906e-07
+      }
+    },
+    {
+      "task": "classification",
+      "classes": 10,
+      "parameters": 1432486,
+      "shape": [
+        2,
+        10
+      ],
+      "max_logit_errors": {
+        "canonical": 0.0,
+        "d4": 2.384185791015625e-07,
+        "so3": 2.980232238769531e-07,
+        "mixed": 2.3096799850463867e-07
+      }
+    },
+    {
+      "task": "segmentation",
+      "classes": 8,
+      "parameters": 1431970,
+      "shape": [
+        9,
+        8
+      ],
+      "max_logit_errors": {
+        "canonical": 0.0,
+        "d4": 7.674098014831543e-07,
+        "so3": 9.834766387939453e-07,
+        "mixed": 9.015202522277832e-07
+      }
+    },
+    {
+      "task": "segmentation",
+      "classes": 25,
+      "parameters": 1436356,
+      "shape": [
+        9,
+        25
+      ],
+      "max_logit_errors": {
+        "canonical": 0.0,
+        "d4": 8.940696716308594e-07,
+        "so3": 1.0728836059570312e-06,
+        "mixed": 8.940696716308594e-07
+      }
+    }
+  ],
+  "segmentation_geometry_fallback": "passed",
+  "input_transform_mutation_check": "passed"
+}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying Gauge-BRep manuscript when using this code."
+type: software
+title: "Gauge-BRep: Chart-Invariant Encoding with Geometric Context for CAD Classification and Face Segmentation"
+authors:
+  - family-names: Wu
+    given-names: Wenyi
+  - family-names: Ye
+    given-names: Hongfei
+  - family-names: Liu
+    given-names: Xunyang
+  - family-names: Qu
+    given-names: Qingyu
+  - family-names: Chen
+    given-names: Yizhe
+  - family-names: Chen
+    given-names: Jianjun
+repository-code: "https://github.com/wuwenyi2022/Gauge-brep"
+license: GPL-3.0-only
+version: 0.1.0
+date-released: 2026-11-30
