@@ -1,0 +1,1636 @@
+{
+  "budgets": [
+    25,
+    50,
+    100,
+    250,
+    1000,
+    2500,
+    10000,
+    41646
+  ],
+  "models": [
+    "UV-Net",
+    "UV-Net (aug)",
+    "AAGNet",
+    "AAGNet (aug)",
+    "BRT",
+    "BRepFormer",
+    "FoV-Net",
+    "Gauge-BRep"
+  ],
+  "data": {
+    "mIoU": {
+      "Canonical": {
+        "UV-Net": [
+          {
+            "mean": 4.88,
+            "sd": 0.3,
+            "mean_text": "4.88",
+            "sd_text": "0.30"
+          },
+          {
+            "mean": 6.66,
+            "sd": 0.76,
+            "mean_text": "6.66",
+            "sd_text": "0.76"
+          },
+          {
+            "mean": 14.39,
+            "sd": 0.67,
+            "mean_text": "14.39",
+            "sd_text": "0.67"
+          },
+          {
+            "mean": 30.75,
+            "sd": 1.79,
+            "mean_text": "30.75",
+            "sd_text": "1.79"
+          },
+          {
+            "mean": 68.42,
+            "sd": 1.12,
+            "mean_text": "68.42",
+            "sd_text": "1.12"
+          },
+          {
+            "mean": 81.22,
+            "sd": 0.79,
+            "mean_text": "81.22",
+            "sd_text": "0.79"
+          },
+          {
+            "mean": 92.5,
+            "sd": 0.21,
+            "mean_text": "92.50",
+            "sd_text": "0.21"
+          },
+          {
+            "mean": 96.92,
+            "sd": 0.07,
+            "mean_text": "96.92",
+            "sd_text": "0.07"
+          }
+        ],
+        "UV-Net (aug)": [
+          {
+            "mean": 4.66,
+            "sd": 0.83,
+            "mean_text": "4.66",
+            "sd_text": "0.83"
+          },
+          {
+            "mean": 6.04,
+            "sd": 0.99,
+            "mean_text": "6.04",
+            "sd_text": "0.99"
+          },
+          {
+            "mean": 20.34,
+            "sd": 0.78,
+            "mean_text": "20.34",
+            "sd_text": "0.78"
+          },
+          {
+            "mean": 45.14,
+            "sd": 1.2,
+            "mean_text": "45.14",
+            "sd_text": "1.20"
+          },
+          {
+            "mean": 70.8,
+            "sd": 0.85,
+            "mean_text": "70.80",
+            "sd_text": "0.85"
+          },
+          {
+            "mean": 82.79,
+            "sd": 0.34,
+            "mean_text": "82.79",
+            "sd_text": "0.34"
+          },
+          {
+            "mean": 91.73,
+            "sd": 0.14,
+            "mean_text": "91.73",
+            "sd_text": "0.14"
+          },
+          {
+            "mean": 95.21,
+            "sd": 0.14,
+            "mean_text": "95.21",
+            "sd_text": "0.14"
+          }
+        ],
+        "AAGNet": [
+          {
+            "mean": 13.29,
+            "sd": 1.64,
+            "mean_text": "13.29",
+            "sd_text": "1.64"
+          },
+          {
+            "mean": 20.39,
+            "sd": 2.38,
+            "mean_text": "20.39",
+            "sd_text": "2.38"
+          },
+          {
+            "mean": 34.67,
+            "sd": 2.28,
+            "mean_text": "34.67",
+            "sd_text": "2.28"
+          },
+          {
+            "mean": 58.88,
+            "sd": 1.32,
+            "mean_text": "58.88",
+            "sd_text": "1.32"
+          },
+          {
+            "mean": 90.17,
+            "sd": 0.54,
+            "mean_text": "90.17",
+            "sd_text": "0.54"
+          },
+          {
+            "mean": 93.82,
+            "sd": 0.23,
+            "mean_text": "93.82",
+            "sd_text": "0.23"
+          },
+          {
+            "mean": 97.45,
+            "sd": 0.07,
+            "mean_text": "97.45",
+            "sd_text": "0.07"
+          },
+          {
+            "mean": 98.66,
+            "sd": 0.06,
+            "mean_text": "98.66",
+            "sd_text": "0.06"
+          }
+        ],
+        "AAGNet (aug)": [
+          {
+            "mean": 18.06,
+            "sd": 2.79,
+            "mean_text": "18.06",
+            "sd_text": "2.79"
+          },
+          {
+            "mean": 25.47,
+            "sd": 3.24,
+            "mean_text": "25.47",
+            "sd_text": "3.24"
+          },
+          {
+            "mean": 46.35,
+            "sd": 2.03,
+            "mean_text": "46.35",
+            "sd_text": "2.03"
+          },
+          {
+            "mean": 60.16,
+            "sd": 0.85,
+            "mean_text": "60.16",
+            "sd_text": "0.85"
+          },
+          {
+            "mean": 87.81,
+            "sd": 0.09,
+            "mean_text": "87.81",
+            "sd_text": "0.09"
+          },
+          {
+            "mean": 92.06,
+            "sd": 0.12,
+            "mean_text": "92.06",
+            "sd_text": "0.12"
+          },
+          {
+            "mean": 96.0,
+            "sd": 0.15,
+            "mean_text": "96.00",
+            "sd_text": "0.15"
+          },
+          {
+            "mean": 97.83,
+            "sd": 0.06,
+            "mean_text": "97.83",
+            "sd_text": "0.06"
+          }
+        ],
+        "BRT": [
+          {
+            "mean": 7.9,
+            "sd": 0.45,
+            "mean_text": "7.90",
+            "sd_text": "0.45"
+          },
+          {
+            "mean": 14.0,
+            "sd": 0.77,
+            "mean_text": "14.00",
+            "sd_text": "0.77"
+          },
+          {
+            "mean": 24.06,
+            "sd": 0.77,
+            "mean_text": "24.06",
+            "sd_text": "0.77"
+          },
+          {
+            "mean": 45.42,
+            "sd": 2.07,
+            "mean_text": "45.42",
+            "sd_text": "2.07"
+          },
+          {
+            "mean": 71.74,
+            "sd": 0.8,
+            "mean_text": "71.74",
+            "sd_text": "0.80"
+          },
+          {
+            "mean": 82.07,
+            "sd": 0.68,
+            "mean_text": "82.07",
+            "sd_text": "0.68"
+          },
+          {
+            "mean": 91.2,
+            "sd": 0.21,
+            "mean_text": "91.20",
+            "sd_text": "0.21"
+          },
+          {
+            "mean": 95.34,
+            "sd": 0.12,
+            "mean_text": "95.34",
+            "sd_text": "0.12"
+          }
+        ],
+        "BRepFormer": [
+          {
+            "mean": 2.4,
+            "sd": 0.65,
+            "mean_text": "2.40",
+            "sd_text": "0.65"
+          },
+          {
+            "mean": 4.72,
+            "sd": 0.63,
+            "mean_text": "4.72",
+            "sd_text": "0.63"
+          },
+          {
+            "mean": 6.96,
+            "sd": 0.61,
+            "mean_text": "6.96",
+            "sd_text": "0.61"
+          },
+          {
+            "mean": 20.84,
+            "sd": 0.62,
+            "mean_text": "20.84",
+            "sd_text": "0.62"
+          },
+          {
+            "mean": 84.89,
+            "sd": 1.5,
+            "mean_text": "84.89",
+            "sd_text": "1.50"
+          },
+          {
+            "mean": 93.23,
+            "sd": 0.18,
+            "mean_text": "93.23",
+            "sd_text": "0.18"
+          },
+          {
+            "mean": 97.95,
+            "sd": 0.27,
+            "mean_text": "97.95",
+            "sd_text": "0.27"
+          },
+          {
+            "mean": 99.13,
+            "sd": 0.05,
+            "mean_text": "99.13",
+            "sd_text": "0.05"
+          }
+        ],
+        "FoV-Net": [
+          {
+            "mean": 17.31,
+            "sd": 2.95,
+            "mean_text": "17.31",
+            "sd_text": "2.95"
+          },
+          {
+            "mean": 24.49,
+            "sd": 2.13,
+            "mean_text": "24.49",
+            "sd_text": "2.13"
+          },
+          {
+            "mean": 41.73,
+            "sd": 2.75,
+            "mean_text": "41.73",
+            "sd_text": "2.75"
+          },
+          {
+            "mean": 59.97,
+            "sd": 2.11,
+            "mean_text": "59.97",
+            "sd_text": "2.11"
+          },
+          {
+            "mean": 82.33,
+            "sd": 1.33,
+            "mean_text": "82.33",
+            "sd_text": "1.33"
+          },
+          {
+            "mean": 89.05,
+            "sd": 0.31,
+            "mean_text": "89.05",
+            "sd_text": "0.31"
+          },
+          {
+            "mean": 94.78,
+            "sd": 0.3,
+            "mean_text": "94.78",
+            "sd_text": "0.30"
+          },
+          {
+            "mean": 97.43,
+            "sd": 0.27,
+            "mean_text": "97.43",
+            "sd_text": "0.27"
+          }
+        ],
+        "Gauge-BRep": [
+          {
+            "mean": 20.62,
+            "sd": 2.44,
+            "mean_text": "20.62",
+            "sd_text": "2.44"
+          },
+          {
+            "mean": 28.17,
+            "sd": 3.49,
+            "mean_text": "28.17",
+            "sd_text": "3.49"
+          },
+          {
+            "mean": 49.41,
+            "sd": 2.07,
+            "mean_text": "49.41",
+            "sd_text": "2.07"
+          },
+          {
+            "mean": 73.93,
+            "sd": 0.57,
+            "mean_text": "73.93",
+            "sd_text": "0.57"
+          },
+          {
+            "mean": 91.03,
+            "sd": 0.48,
+            "mean_text": "91.03",
+            "sd_text": "0.48"
+          },
+          {
+            "mean": 94.17,
+            "sd": 0.1,
+            "mean_text": "94.17",
+            "sd_text": "0.10"
+          },
+          {
+            "mean": 97.01,
+            "sd": 0.17,
+            "mean_text": "97.01",
+            "sd_text": "0.17"
+          },
+          {
+            "mean": 98.81,
+            "sd": 0.07,
+            "mean_text": "98.81",
+            "sd_text": "0.07"
+          }
+        ]
+      },
+      "Mixed": {
+        "UV-Net": [
+          {
+            "mean": 4.65,
+            "sd": 0.36,
+            "mean_text": "4.65",
+            "sd_text": "0.36"
+          },
+          {
+            "mean": 5.49,
+            "sd": 0.56,
+            "mean_text": "5.49",
+            "sd_text": "0.56"
+          },
+          {
+            "mean": 10.84,
+            "sd": 0.32,
+            "mean_text": "10.84",
+            "sd_text": "0.32"
+          },
+          {
+            "mean": 16.64,
+            "sd": 1.85,
+            "mean_text": "16.64",
+            "sd_text": "1.85"
+          },
+          {
+            "mean": 18.73,
+            "sd": 2.32,
+            "mean_text": "18.73",
+            "sd_text": "2.32"
+          },
+          {
+            "mean": 16.55,
+            "sd": 2.34,
+            "mean_text": "16.55",
+            "sd_text": "2.34"
+          },
+          {
+            "mean": 13.25,
+            "sd": 1.36,
+            "mean_text": "13.25",
+            "sd_text": "1.36"
+          },
+          {
+            "mean": 13.53,
+            "sd": 0.98,
+            "mean_text": "13.53",
+            "sd_text": "0.98"
+          }
+        ],
+        "UV-Net (aug)": [
+          {
+            "mean": 4.64,
+            "sd": 0.83,
+            "mean_text": "4.64",
+            "sd_text": "0.83"
+          },
+          {
+            "mean": 6.08,
+            "sd": 0.92,
+            "mean_text": "6.08",
+            "sd_text": "0.92"
+          },
+          {
+            "mean": 19.94,
+            "sd": 1.09,
+            "mean_text": "19.94",
+            "sd_text": "1.09"
+          },
+          {
+            "mean": 45.0,
+            "sd": 0.82,
+            "mean_text": "45.00",
+            "sd_text": "0.82"
+          },
+          {
+            "mean": 70.73,
+            "sd": 0.83,
+            "mean_text": "70.73",
+            "sd_text": "0.83"
+          },
+          {
+            "mean": 82.65,
+            "sd": 0.27,
+            "mean_text": "82.65",
+            "sd_text": "0.27"
+          },
+          {
+            "mean": 91.6,
+            "sd": 0.18,
+            "mean_text": "91.60",
+            "sd_text": "0.18"
+          },
+          {
+            "mean": 93.75,
+            "sd": 1.2,
+            "mean_text": "93.75",
+            "sd_text": "1.20"
+          }
+        ],
+        "AAGNet": [
+          {
+            "mean": 13.08,
+            "sd": 1.57,
+            "mean_text": "13.08",
+            "sd_text": "1.57"
+          },
+          {
+            "mean": 18.22,
+            "sd": 2.21,
+            "mean_text": "18.22",
+            "sd_text": "2.21"
+          },
+          {
+            "mean": 33.82,
+            "sd": 2.38,
+            "mean_text": "33.82",
+            "sd_text": "2.38"
+          },
+          {
+            "mean": 51.32,
+            "sd": 4.87,
+            "mean_text": "51.32",
+            "sd_text": "4.87"
+          },
+          {
+            "mean": 61.84,
+            "sd": 5.6,
+            "mean_text": "61.84",
+            "sd_text": "5.60"
+          },
+          {
+            "mean": 62.27,
+            "sd": 6.81,
+            "mean_text": "62.27",
+            "sd_text": "6.81"
+          },
+          {
+            "mean": 55.93,
+            "sd": 2.33,
+            "mean_text": "55.93",
+            "sd_text": "2.33"
+          },
+          {
+            "mean": 55.32,
+            "sd": 2.96,
+            "mean_text": "55.32",
+            "sd_text": "2.96"
+          }
+        ],
+        "AAGNet (aug)": [
+          {
+            "mean": 15.03,
+            "sd": 2.81,
+            "mean_text": "15.03",
+            "sd_text": "2.81"
+          },
+          {
+            "mean": 22.37,
+            "sd": 3.27,
+            "mean_text": "22.37",
+            "sd_text": "3.27"
+          },
+          {
+            "mean": 40.35,
+            "sd": 2.02,
+            "mean_text": "40.35",
+            "sd_text": "2.02"
+          },
+          {
+            "mean": 58.09,
+            "sd": 0.78,
+            "mean_text": "58.09",
+            "sd_text": "0.78"
+          },
+          {
+            "mean": 87.25,
+            "sd": 0.32,
+            "mean_text": "87.25",
+            "sd_text": "0.32"
+          },
+          {
+            "mean": 90.48,
+            "sd": 0.44,
+            "mean_text": "90.48",
+            "sd_text": "0.44"
+          },
+          {
+            "mean": 89.99,
+            "sd": 0.68,
+            "mean_text": "89.99",
+            "sd_text": "0.68"
+          },
+          {
+            "mean": 88.64,
+            "sd": 1.09,
+            "mean_text": "88.64",
+            "sd_text": "1.09"
+          }
+        ],
+        "BRT": [
+          {
+            "mean": 6.85,
+            "sd": 0.43,
+            "mean_text": "6.85",
+            "sd_text": "0.43"
+          },
+          {
+            "mean": 11.37,
+            "sd": 0.42,
+            "mean_text": "11.37",
+            "sd_text": "0.42"
+          },
+          {
+            "mean": 17.66,
+            "sd": 1.11,
+            "mean_text": "17.66",
+            "sd_text": "1.11"
+          },
+          {
+            "mean": 25.72,
+            "sd": 1.28,
+            "mean_text": "25.72",
+            "sd_text": "1.28"
+          },
+          {
+            "mean": 27.16,
+            "sd": 1.67,
+            "mean_text": "27.16",
+            "sd_text": "1.67"
+          },
+          {
+            "mean": 29.66,
+            "sd": 2.57,
+            "mean_text": "29.66",
+            "sd_text": "2.57"
+          },
+          {
+            "mean": 31.4,
+            "sd": 3.62,
+            "mean_text": "31.40",
+            "sd_text": "3.62"
+          },
+          {
+            "mean": 28.87,
+            "sd": 3.67,
+            "mean_text": "28.87",
+            "sd_text": "3.67"
+          }
+        ],
+        "BRepFormer": [
+          {
+            "mean": 1.9,
+            "sd": 0.37,
+            "mean_text": "1.90",
+            "sd_text": "0.37"
+          },
+          {
+            "mean": 4.67,
+            "sd": 0.63,
+            "mean_text": "4.67",
+            "sd_text": "0.63"
+          },
+          {
+            "mean": 6.74,
+            "sd": 0.61,
+            "mean_text": "6.74",
+            "sd_text": "0.61"
+          },
+          {
+            "mean": 18.22,
+            "sd": 1.63,
+            "mean_text": "18.22",
+            "sd_text": "1.63"
+          },
+          {
+            "mean": 51.49,
+            "sd": 7.68,
+            "mean_text": "51.49",
+            "sd_text": "7.68"
+          },
+          {
+            "mean": 68.1,
+            "sd": 4.71,
+            "mean_text": "68.10",
+            "sd_text": "4.71"
+          },
+          {
+            "mean": 72.17,
+            "sd": 8.9,
+            "mean_text": "72.17",
+            "sd_text": "8.90"
+          },
+          {
+            "mean": 91.57,
+            "sd": 3.77,
+            "mean_text": "91.57",
+            "sd_text": "3.77"
+          }
+        ],
+        "FoV-Net": [
+          {
+            "mean": 14.87,
+            "sd": 2.45,
+            "mean_text": "14.87",
+            "sd_text": "2.45"
+          },
+          {
+            "mean": 20.05,
+            "sd": 2.3,
+            "mean_text": "20.05",
+            "sd_text": "2.30"
+          },
+          {
+            "mean": 35.55,
+            "sd": 3.04,
+            "mean_text": "35.55",
+            "sd_text": "3.04"
+          },
+          {
+            "mean": 45.86,
+            "sd": 2.77,
+            "mean_text": "45.86",
+            "sd_text": "2.77"
+          },
+          {
+            "mean": 56.77,
+            "sd": 3.27,
+            "mean_text": "56.77",
+            "sd_text": "3.27"
+          },
+          {
+            "mean": 63.54,
+            "sd": 3.38,
+            "mean_text": "63.54",
+            "sd_text": "3.38"
+          },
+          {
+            "mean": 66.32,
+            "sd": 2.17,
+            "mean_text": "66.32",
+            "sd_text": "2.17"
+          },
+          {
+            "mean": 70.06,
+            "sd": 3.65,
+            "mean_text": "70.06",
+            "sd_text": "3.65"
+          }
+        ],
+        "Gauge-BRep": [
+          {
+            "mean": 20.62,
+            "sd": 2.44,
+            "mean_text": "20.62",
+            "sd_text": "2.44"
+          },
+          {
+            "mean": 28.17,
+            "sd": 3.49,
+            "mean_text": "28.17",
+            "sd_text": "3.49"
+          },
+          {
+            "mean": 49.41,
+            "sd": 2.07,
+            "mean_text": "49.41",
+            "sd_text": "2.07"
+          },
+          {
+            "mean": 73.93,
+            "sd": 0.57,
+            "mean_text": "73.93",
+            "sd_text": "0.57"
+          },
+          {
+            "mean": 91.03,
+            "sd": 0.48,
+            "mean_text": "91.03",
+            "sd_text": "0.48"
+          },
+          {
+            "mean": 94.17,
+            "sd": 0.1,
+            "mean_text": "94.17",
+            "sd_text": "0.10"
+          },
+          {
+            "mean": 97.01,
+            "sd": 0.17,
+            "mean_text": "97.01",
+            "sd_text": "0.17"
+          },
+          {
+            "mean": 98.81,
+            "sd": 0.07,
+            "mean_text": "98.81",
+            "sd_text": "0.07"
+          }
+        ]
+      }
+    },
+    "accuracy": {
+      "Canonical": {
+        "UV-Net": [
+          {
+            "mean": 27.74,
+            "sd": 1.21,
+            "mean_text": "27.74",
+            "sd_text": "1.21"
+          },
+          {
+            "mean": 30.35,
+            "sd": 2.33,
+            "mean_text": "30.35",
+            "sd_text": "2.33"
+          },
+          {
+            "mean": 42.22,
+            "sd": 1.5,
+            "mean_text": "42.22",
+            "sd_text": "1.50"
+          },
+          {
+            "mean": 63.56,
+            "sd": 2.45,
+            "mean_text": "63.56",
+            "sd_text": "2.45"
+          },
+          {
+            "mean": 88.76,
+            "sd": 0.43,
+            "mean_text": "88.76",
+            "sd_text": "0.43"
+          },
+          {
+            "mean": 93.88,
+            "sd": 0.32,
+            "mean_text": "93.88",
+            "sd_text": "0.32"
+          },
+          {
+            "mean": 97.73,
+            "sd": 0.06,
+            "mean_text": "97.73",
+            "sd_text": "0.06"
+          },
+          {
+            "mean": 99.04,
+            "sd": 0.02,
+            "mean_text": "99.04",
+            "sd_text": "0.02"
+          }
+        ],
+        "UV-Net (aug)": [
+          {
+            "mean": 28.33,
+            "sd": 2.24,
+            "mean_text": "28.33",
+            "sd_text": "2.24"
+          },
+          {
+            "mean": 31.94,
+            "sd": 2.73,
+            "mean_text": "31.94",
+            "sd_text": "2.73"
+          },
+          {
+            "mean": 52.42,
+            "sd": 1.96,
+            "mean_text": "52.42",
+            "sd_text": "1.96"
+          },
+          {
+            "mean": 76.36,
+            "sd": 0.97,
+            "mean_text": "76.36",
+            "sd_text": "0.97"
+          },
+          {
+            "mean": 89.17,
+            "sd": 0.33,
+            "mean_text": "89.17",
+            "sd_text": "0.33"
+          },
+          {
+            "mean": 94.22,
+            "sd": 0.13,
+            "mean_text": "94.22",
+            "sd_text": "0.13"
+          },
+          {
+            "mean": 97.4,
+            "sd": 0.05,
+            "mean_text": "97.40",
+            "sd_text": "0.05"
+          },
+          {
+            "mean": 98.53,
+            "sd": 0.04,
+            "mean_text": "98.53",
+            "sd_text": "0.04"
+          }
+        ],
+        "AAGNet": [
+          {
+            "mean": 41.81,
+            "sd": 1.36,
+            "mean_text": "41.81",
+            "sd_text": "1.36"
+          },
+          {
+            "mean": 47.87,
+            "sd": 1.79,
+            "mean_text": "47.87",
+            "sd_text": "1.79"
+          },
+          {
+            "mean": 70.05,
+            "sd": 2.83,
+            "mean_text": "70.05",
+            "sd_text": "2.83"
+          },
+          {
+            "mean": 85.0,
+            "sd": 0.74,
+            "mean_text": "85.00",
+            "sd_text": "0.74"
+          },
+          {
+            "mean": 96.69,
+            "sd": 0.18,
+            "mean_text": "96.69",
+            "sd_text": "0.18"
+          },
+          {
+            "mean": 97.94,
+            "sd": 0.05,
+            "mean_text": "97.94",
+            "sd_text": "0.05"
+          },
+          {
+            "mean": 99.11,
+            "sd": 0.02,
+            "mean_text": "99.11",
+            "sd_text": "0.02"
+          },
+          {
+            "mean": 99.51,
+            "sd": 0.02,
+            "mean_text": "99.51",
+            "sd_text": "0.02"
+          }
+        ],
+        "AAGNet (aug)": [
+          {
+            "mean": 45.29,
+            "sd": 2.74,
+            "mean_text": "45.29",
+            "sd_text": "2.74"
+          },
+          {
+            "mean": 50.55,
+            "sd": 2.21,
+            "mean_text": "50.55",
+            "sd_text": "2.21"
+          },
+          {
+            "mean": 73.74,
+            "sd": 1.54,
+            "mean_text": "73.74",
+            "sd_text": "1.54"
+          },
+          {
+            "mean": 85.41,
+            "sd": 0.3,
+            "mean_text": "85.41",
+            "sd_text": "0.30"
+          },
+          {
+            "mean": 95.68,
+            "sd": 0.05,
+            "mean_text": "95.68",
+            "sd_text": "0.05"
+          },
+          {
+            "mean": 97.3,
+            "sd": 0.02,
+            "mean_text": "97.30",
+            "sd_text": "0.02"
+          },
+          {
+            "mean": 98.63,
+            "sd": 0.04,
+            "mean_text": "98.63",
+            "sd_text": "0.04"
+          },
+          {
+            "mean": 99.24,
+            "sd": 0.02,
+            "mean_text": "99.24",
+            "sd_text": "0.02"
+          }
+        ],
+        "BRT": [
+          {
+            "mean": 35.19,
+            "sd": 1.45,
+            "mean_text": "35.19",
+            "sd_text": "1.45"
+          },
+          {
+            "mean": 46.71,
+            "sd": 1.08,
+            "mean_text": "46.71",
+            "sd_text": "1.08"
+          },
+          {
+            "mean": 58.5,
+            "sd": 0.99,
+            "mean_text": "58.50",
+            "sd_text": "0.99"
+          },
+          {
+            "mean": 75.62,
+            "sd": 1.03,
+            "mean_text": "75.62",
+            "sd_text": "1.03"
+          },
+          {
+            "mean": 89.5,
+            "sd": 0.35,
+            "mean_text": "89.50",
+            "sd_text": "0.35"
+          },
+          {
+            "mean": 93.49,
+            "sd": 0.2,
+            "mean_text": "93.49",
+            "sd_text": "0.20"
+          },
+          {
+            "mean": 96.72,
+            "sd": 0.08,
+            "mean_text": "96.72",
+            "sd_text": "0.08"
+          },
+          {
+            "mean": 98.18,
+            "sd": 0.05,
+            "mean_text": "98.18",
+            "sd_text": "0.05"
+          }
+        ],
+        "BRepFormer": [
+          {
+            "mean": 11.47,
+            "sd": 3.01,
+            "mean_text": "11.47",
+            "sd_text": "3.01"
+          },
+          {
+            "mean": 25.95,
+            "sd": 1.9,
+            "mean_text": "25.95",
+            "sd_text": "1.90"
+          },
+          {
+            "mean": 33.71,
+            "sd": 0.9,
+            "mean_text": "33.71",
+            "sd_text": "0.90"
+          },
+          {
+            "mean": 53.93,
+            "sd": 1.31,
+            "mean_text": "53.93",
+            "sd_text": "1.31"
+          },
+          {
+            "mean": 95.04,
+            "sd": 0.59,
+            "mean_text": "95.04",
+            "sd_text": "0.59"
+          },
+          {
+            "mean": 97.88,
+            "sd": 0.07,
+            "mean_text": "97.88",
+            "sd_text": "0.07"
+          },
+          {
+            "mean": 99.33,
+            "sd": 0.09,
+            "mean_text": "99.33",
+            "sd_text": "0.09"
+          },
+          {
+            "mean": 99.7,
+            "sd": 0.02,
+            "mean_text": "99.70",
+            "sd_text": "0.02"
+          }
+        ],
+        "FoV-Net": [
+          {
+            "mean": 50.15,
+            "sd": 4.36,
+            "mean_text": "50.15",
+            "sd_text": "4.36"
+          },
+          {
+            "mean": 59.77,
+            "sd": 2.3,
+            "mean_text": "59.77",
+            "sd_text": "2.30"
+          },
+          {
+            "mean": 74.83,
+            "sd": 0.96,
+            "mean_text": "74.83",
+            "sd_text": "0.96"
+          },
+          {
+            "mean": 82.03,
+            "sd": 2.37,
+            "mean_text": "82.03",
+            "sd_text": "2.37"
+          },
+          {
+            "mean": 93.92,
+            "sd": 1.22,
+            "mean_text": "93.92",
+            "sd_text": "1.22"
+          },
+          {
+            "mean": 96.56,
+            "sd": 0.14,
+            "mean_text": "96.56",
+            "sd_text": "0.14"
+          },
+          {
+            "mean": 98.4,
+            "sd": 0.08,
+            "mean_text": "98.40",
+            "sd_text": "0.08"
+          },
+          {
+            "mean": 99.2,
+            "sd": 0.08,
+            "mean_text": "99.20",
+            "sd_text": "0.08"
+          }
+        ],
+        "Gauge-BRep": [
+          {
+            "mean": 51.25,
+            "sd": 3.08,
+            "mean_text": "51.25",
+            "sd_text": "3.08"
+          },
+          {
+            "mean": 61.25,
+            "sd": 3.68,
+            "mean_text": "61.25",
+            "sd_text": "3.68"
+          },
+          {
+            "mean": 79.49,
+            "sd": 1.26,
+            "mean_text": "79.49",
+            "sd_text": "1.26"
+          },
+          {
+            "mean": 91.19,
+            "sd": 0.26,
+            "mean_text": "91.19",
+            "sd_text": "0.26"
+          },
+          {
+            "mean": 97.13,
+            "sd": 0.14,
+            "mean_text": "97.13",
+            "sd_text": "0.14"
+          },
+          {
+            "mean": 98.18,
+            "sd": 0.04,
+            "mean_text": "98.18",
+            "sd_text": "0.04"
+          },
+          {
+            "mean": 99.07,
+            "sd": 0.05,
+            "mean_text": "99.07",
+            "sd_text": "0.05"
+          },
+          {
+            "mean": 99.61,
+            "sd": 0.01,
+            "mean_text": "99.61",
+            "sd_text": "0.01"
+          }
+        ]
+      },
+      "Mixed": {
+        "UV-Net": [
+          {
+            "mean": 25.89,
+            "sd": 1.37,
+            "mean_text": "25.89",
+            "sd_text": "1.37"
+          },
+          {
+            "mean": 24.95,
+            "sd": 2.7,
+            "mean_text": "24.95",
+            "sd_text": "2.70"
+          },
+          {
+            "mean": 32.96,
+            "sd": 2.46,
+            "mean_text": "32.96",
+            "sd_text": "2.46"
+          },
+          {
+            "mean": 44.53,
+            "sd": 2.33,
+            "mean_text": "44.53",
+            "sd_text": "2.33"
+          },
+          {
+            "mean": 38.84,
+            "sd": 4.7,
+            "mean_text": "38.84",
+            "sd_text": "4.70"
+          },
+          {
+            "mean": 36.4,
+            "sd": 4.04,
+            "mean_text": "36.40",
+            "sd_text": "4.04"
+          },
+          {
+            "mean": 26.69,
+            "sd": 4.08,
+            "mean_text": "26.69",
+            "sd_text": "4.08"
+          },
+          {
+            "mean": 27.7,
+            "sd": 2.7,
+            "mean_text": "27.70",
+            "sd_text": "2.70"
+          }
+        ],
+        "UV-Net (aug)": [
+          {
+            "mean": 28.33,
+            "sd": 2.31,
+            "mean_text": "28.33",
+            "sd_text": "2.31"
+          },
+          {
+            "mean": 32.09,
+            "sd": 2.59,
+            "mean_text": "32.09",
+            "sd_text": "2.59"
+          },
+          {
+            "mean": 51.76,
+            "sd": 2.37,
+            "mean_text": "51.76",
+            "sd_text": "2.37"
+          },
+          {
+            "mean": 76.18,
+            "sd": 0.98,
+            "mean_text": "76.18",
+            "sd_text": "0.98"
+          },
+          {
+            "mean": 89.17,
+            "sd": 0.29,
+            "mean_text": "89.17",
+            "sd_text": "0.29"
+          },
+          {
+            "mean": 94.17,
+            "sd": 0.12,
+            "mean_text": "94.17",
+            "sd_text": "0.12"
+          },
+          {
+            "mean": 97.35,
+            "sd": 0.04,
+            "mean_text": "97.35",
+            "sd_text": "0.04"
+          },
+          {
+            "mean": 97.84,
+            "sd": 0.61,
+            "mean_text": "97.84",
+            "sd_text": "0.61"
+          }
+        ],
+        "AAGNet": [
+          {
+            "mean": 41.55,
+            "sd": 1.24,
+            "mean_text": "41.55",
+            "sd_text": "1.24"
+          },
+          {
+            "mean": 47.48,
+            "sd": 1.64,
+            "mean_text": "47.48",
+            "sd_text": "1.64"
+          },
+          {
+            "mean": 69.26,
+            "sd": 2.87,
+            "mean_text": "69.26",
+            "sd_text": "2.87"
+          },
+          {
+            "mean": 79.7,
+            "sd": 2.92,
+            "mean_text": "79.70",
+            "sd_text": "2.92"
+          },
+          {
+            "mean": 79.04,
+            "sd": 5.52,
+            "mean_text": "79.04",
+            "sd_text": "5.52"
+          },
+          {
+            "mean": 78.47,
+            "sd": 6.02,
+            "mean_text": "78.47",
+            "sd_text": "6.02"
+          },
+          {
+            "mean": 73.85,
+            "sd": 2.08,
+            "mean_text": "73.85",
+            "sd_text": "2.08"
+          },
+          {
+            "mean": 69.29,
+            "sd": 5.94,
+            "mean_text": "69.29",
+            "sd_text": "5.94"
+          }
+        ],
+        "AAGNet (aug)": [
+          {
+            "mean": 45.24,
+            "sd": 2.75,
+            "mean_text": "45.24",
+            "sd_text": "2.75"
+          },
+          {
+            "mean": 50.55,
+            "sd": 2.22,
+            "mean_text": "50.55",
+            "sd_text": "2.22"
+          },
+          {
+            "mean": 73.73,
+            "sd": 1.54,
+            "mean_text": "73.73",
+            "sd_text": "1.54"
+          },
+          {
+            "mean": 80.39,
+            "sd": 0.28,
+            "mean_text": "80.39",
+            "sd_text": "0.28"
+          },
+          {
+            "mean": 85.49,
+            "sd": 0.09,
+            "mean_text": "85.49",
+            "sd_text": "0.09"
+          },
+          {
+            "mean": 90.68,
+            "sd": 0.21,
+            "mean_text": "90.68",
+            "sd_text": "0.21"
+          },
+          {
+            "mean": 91.31,
+            "sd": 0.39,
+            "mean_text": "91.31",
+            "sd_text": "0.39"
+          },
+          {
+            "mean": 93.05,
+            "sd": 1.1,
+            "mean_text": "93.05",
+            "sd_text": "1.10"
+          }
+        ],
+        "BRT": [
+          {
+            "mean": 31.69,
+            "sd": 1.66,
+            "mean_text": "31.69",
+            "sd_text": "1.66"
+          },
+          {
+            "mean": 40.01,
+            "sd": 0.55,
+            "mean_text": "40.01",
+            "sd_text": "0.55"
+          },
+          {
+            "mean": 45.88,
+            "sd": 2.21,
+            "mean_text": "45.88",
+            "sd_text": "2.21"
+          },
+          {
+            "mean": 51.26,
+            "sd": 1.88,
+            "mean_text": "51.26",
+            "sd_text": "1.88"
+          },
+          {
+            "mean": 46.96,
+            "sd": 2.5,
+            "mean_text": "46.96",
+            "sd_text": "2.50"
+          },
+          {
+            "mean": 46.14,
+            "sd": 2.42,
+            "mean_text": "46.14",
+            "sd_text": "2.42"
+          },
+          {
+            "mean": 46.02,
+            "sd": 4.31,
+            "mean_text": "46.02",
+            "sd_text": "4.31"
+          },
+          {
+            "mean": 39.57,
+            "sd": 3.96,
+            "mean_text": "39.57",
+            "sd_text": "3.96"
+          }
+        ],
+        "BRepFormer": [
+          {
+            "mean": 8.42,
+            "sd": 1.74,
+            "mean_text": "8.42",
+            "sd_text": "1.74"
+          },
+          {
+            "mean": 24.89,
+            "sd": 1.59,
+            "mean_text": "24.89",
+            "sd_text": "1.59"
+          },
+          {
+            "mean": 32.95,
+            "sd": 0.92,
+            "mean_text": "32.95",
+            "sd_text": "0.92"
+          },
+          {
+            "mean": 48.82,
+            "sd": 2.07,
+            "mean_text": "48.82",
+            "sd_text": "2.07"
+          },
+          {
+            "mean": 72.35,
+            "sd": 7.66,
+            "mean_text": "72.35",
+            "sd_text": "7.66"
+          },
+          {
+            "mean": 82.83,
+            "sd": 5.1,
+            "mean_text": "82.83",
+            "sd_text": "5.10"
+          },
+          {
+            "mean": 84.41,
+            "sd": 7.47,
+            "mean_text": "84.41",
+            "sd_text": "7.47"
+          },
+          {
+            "mean": 96.73,
+            "sd": 2.15,
+            "mean_text": "96.73",
+            "sd_text": "2.15"
+          }
+        ],
+        "FoV-Net": [
+          {
+            "mean": 46.65,
+            "sd": 3.74,
+            "mean_text": "46.65",
+            "sd_text": "3.74"
+          },
+          {
+            "mean": 53.91,
+            "sd": 2.36,
+            "mean_text": "53.91",
+            "sd_text": "2.36"
+          },
+          {
+            "mean": 70.4,
+            "sd": 1.83,
+            "mean_text": "70.40",
+            "sd_text": "1.83"
+          },
+          {
+            "mean": 74.65,
+            "sd": 2.07,
+            "mean_text": "74.65",
+            "sd_text": "2.07"
+          },
+          {
+            "mean": 80.34,
+            "sd": 2.61,
+            "mean_text": "80.34",
+            "sd_text": "2.61"
+          },
+          {
+            "mean": 83.61,
+            "sd": 2.82,
+            "mean_text": "83.61",
+            "sd_text": "2.82"
+          },
+          {
+            "mean": 86.53,
+            "sd": 1.51,
+            "mean_text": "86.53",
+            "sd_text": "1.51"
+          },
+          {
+            "mean": 88.21,
+            "sd": 2.0,
+            "mean_text": "88.21",
+            "sd_text": "2.00"
+          }
+        ],
+        "Gauge-BRep": [
+          {
+            "mean": 51.25,
+            "sd": 3.08,
+            "mean_text": "51.25",
+            "sd_text": "3.08"
+          },
+          {
+            "mean": 61.25,
+            "sd": 3.68,
+            "mean_text": "61.25",
+            "sd_text": "3.68"
+          },
+          {
+            "mean": 79.49,
+            "sd": 1.26,
+            "mean_text": "79.49",
+            "sd_text": "1.26"
+          },
+          {
+            "mean": 91.19,
+            "sd": 0.27,
+            "mean_text": "91.19",
+            "sd_text": "0.27"
+          },
+          {
+            "mean": 97.13,
+            "sd": 0.14,
+            "mean_text": "97.13",
+            "sd_text": "0.14"
+          },
+          {
+            "mean": 98.18,
+            "sd": 0.04,
+            "mean_text": "98.18",
+            "sd_text": "0.04"
+          },
+          {
+            "mean": 99.07,
+            "sd": 0.05,
+            "mean_text": "99.07",
+            "sd_text": "0.05"
+          },
+          {
+            "mean": 99.6,
+            "sd": 0.01,
+            "mean_text": "99.60",
+            "sd_text": "0.01"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,3271 @@
+{
+  "scope": "Main paper Tables 1-7, at displayed precision",
+  "tables": [
+    {
+      "label": "tab:classification",
+      "rows": [
+        {
+          "dataset": "SolidLetters",
+          "cells": [
+            "UV-Net",
+            {
+              "mean": 96.87,
+              "sample_sd": 0.14,
+              "mean_text": "96.87",
+              "sd_text": "0.14"
+            },
+            {
+              "mean": 95.33,
+              "sample_sd": 0.26,
+              "mean_text": "95.33",
+              "sd_text": "0.26"
+            },
+            {
+              "mean": 9.07,
+              "sample_sd": 0.4,
+              "mean_text": "9.07",
+              "sd_text": "0.40"
+            },
+            {
+              "mean": 8.67,
+              "sample_sd": 0.46,
+              "mean_text": "8.67",
+              "sd_text": "0.46"
+            }
+          ]
+        },
+        {
+          "dataset": "SolidLetters",
+          "cells": [
+            "AAGNet",
+            {
+              "mean": 94.7,
+              "sample_sd": 0.56,
+              "mean_text": "94.70",
+              "sd_text": "0.56"
+            },
+            {
+              "mean": 93.79,
+              "sample_sd": 0.64,
+              "mean_text": "93.79",
+              "sd_text": "0.64"
+            },
+            {
+              "mean": 12.12,
+              "sample_sd": 0.49,
+              "mean_text": "12.12",
+              "sd_text": "0.49"
+            },
+            {
+              "mean": 11.92,
+              "sample_sd": 0.41,
+              "mean_text": "11.92",
+              "sd_text": "0.41"
+            }
+          ]
+        },
+        {
+          "dataset": "SolidLetters",
+          "cells": [
+            "UV-Net (aug)",
+            {
+              "mean": 92.29,
+              "sample_sd": 0.39,
+              "mean_text": "92.29",
+              "sd_text": "0.39"
+            },
+            {
+              "mean": 46.0,
+              "sample_sd": 2.36,
+              "mean_text": "46.00",
+              "sd_text": "2.36"
+            },
+            {
+              "mean": 92.29,
+              "sample_sd": 0.41,
+              "mean_text": "92.29",
+              "sd_text": "0.41"
+            },
+            {
+              "mean": 45.96,
+              "sample_sd": 2.44,
+              "mean_text": "45.96",
+              "sd_text": "2.44"
+            }
+          ]
+        },
+        {
+          "dataset": "SolidLetters",
+          "cells": [
+            "AAGNet (aug)",
+            {
+              "mean": 94.7,
+              "sample_sd": 0.09,
+              "mean_text": "94.70",
+              "sd_text": "0.09"
+            },
+            {
+              "mean": 62.33,
+              "sample_sd": 1.4,
+              "mean_text": "62.33",
+              "sd_text": "1.40"
+            },
+            {
+              "mean": 94.69,
+              "sample_sd": 0.08,
+              "mean_text": "94.69",
+              "sd_text": "0.08"
+            },
+            {
+              "mean": 62.24,
+              "sample_sd": 1.08,
+              "mean_text": "62.24",
+              "sd_text": "1.08"
+            }
+          ]
+        },
+        {
+          "dataset": "SolidLetters",
+          "cells": [
+            "BRT",
+            {
+              "mean": 95.82,
+              "sample_sd": 0.11,
+              "mean_text": "95.82",
+              "sd_text": "0.11"
+            },
+            {
+              "mean": 95.82,
+              "sample_sd": 0.11,
+              "mean_text": "95.82",
+              "sd_text": "0.11"
+            },
+            {
+              "mean": 11.62,
+              "sample_sd": 0.93,
+              "mean_text": "11.62",
+              "sd_text": "0.93"
+            },
+            {
+              "mean": 11.62,
+              "sample_sd": 0.93,
+              "mean_text": "11.62",
+              "sd_text": "0.93"
+            }
+          ]
+        },
+        {
+          "dataset": "SolidLetters",
+          "cells": [
+            "FoV-Net",
+            {
+              "mean": 95.99,
+              "sample_sd": 0.17,
+              "mean_text": "95.99",
+              "sd_text": "0.17"
+            },
+            {
+              "mean": 69.31,
+              "sample_sd": 3.14,
+              "mean_text": "69.31",
+              "sd_text": "3.14"
+            },
+            {
+              "mean": 95.99,
+              "sample_sd": 0.17,
+              "mean_text": "95.99",
+              "sd_text": "0.17"
+            },
+            {
+              "mean": 69.31,
+              "sample_sd": 3.14,
+              "mean_text": "69.31",
+              "sd_text": "3.14"
+            }
+          ]
+        },
+        {
+          "dataset": "SolidLetters",
+          "cells": [
+            "Gauge-BRep",
+            {
+              "mean": 96.29,
+              "sample_sd": 0.13,
+              "mean_text": "96.29",
+              "sd_text": "0.13"
+            },
+            {
+              "mean": 96.29,
+              "sample_sd": 0.13,
+              "mean_text": "96.29",
+              "sd_text": "0.13"
+            },
+            {
+              "mean": 96.29,
+              "sample_sd": 0.14,
+              "mean_text": "96.29",
+              "sd_text": "0.14"
+            },
+            {
+              "mean": 96.29,
+              "sample_sd": 0.14,
+              "mean_text": "96.29",
+              "sd_text": "0.14"
+            }
+          ]
+        },
+        {
+          "dataset": "TMCAD",
+          "cells": [
+            "UV-Net",
+            {
+              "mean": 84.92,
+              "sample_sd": 0.61,
+              "mean_text": "84.92",
+              "sd_text": "0.61"
+            },
+            {
+              "mean": 77.96,
+              "sample_sd": 1.36,
+              "mean_text": "77.96",
+              "sd_text": "1.36"
+            },
+            {
+              "mean": 62.39,
+              "sample_sd": 0.69,
+              "mean_text": "62.39",
+              "sd_text": "0.69"
+            },
+            {
+              "mean": 57.93,
+              "sample_sd": 0.68,
+              "mean_text": "57.93",
+              "sd_text": "0.68"
+            }
+          ]
+        },
+        {
+          "dataset": "TMCAD",
+          "cells": [
+            "AAGNet",
+            {
+              "mean": 84.38,
+              "sample_sd": 0.69,
+              "mean_text": "84.38",
+              "sd_text": "0.69"
+            },
+            {
+              "mean": 78.6,
+              "sample_sd": 1.46,
+              "mean_text": "78.60",
+              "sd_text": "1.46"
+            },
+            {
+              "mean": 72.79,
+              "sample_sd": 1.01,
+              "mean_text": "72.79",
+              "sd_text": "1.01"
+            },
+            {
+              "mean": 69.36,
+              "sample_sd": 1.74,
+              "mean_text": "69.36",
+              "sd_text": "1.74"
+            }
+          ]
+        },
+        {
+          "dataset": "TMCAD",
+          "cells": [
+            "UV-Net (aug)",
+            {
+              "mean": 85.81,
+              "sample_sd": 0.48,
+              "mean_text": "85.81",
+              "sd_text": "0.48"
+            },
+            {
+              "mean": 82.23,
+              "sample_sd": 1.97,
+              "mean_text": "82.23",
+              "sd_text": "1.97"
+            },
+            {
+              "mean": 85.52,
+              "sample_sd": 0.26,
+              "mean_text": "85.52",
+              "sd_text": "0.26"
+            },
+            {
+              "mean": 81.9,
+              "sample_sd": 1.69,
+              "mean_text": "81.90",
+              "sd_text": "1.69"
+            }
+          ]
+        },
+        {
+          "dataset": "TMCAD",
+          "cells": [
+            "AAGNet (aug)",
+            {
+              "mean": 84.64,
+              "sample_sd": 0.86,
+              "mean_text": "84.64",
+              "sd_text": "0.86"
+            },
+            {
+              "mean": 84.41,
+              "sample_sd": 1.14,
+              "mean_text": "84.41",
+              "sd_text": "1.14"
+            },
+            {
+              "mean": 84.8,
+              "sample_sd": 0.78,
+              "mean_text": "84.80",
+              "sd_text": "0.78"
+            },
+            {
+              "mean": 84.38,
+              "sample_sd": 0.98,
+              "mean_text": "84.38",
+              "sd_text": "0.98"
+            }
+          ]
+        },
+        {
+          "dataset": "TMCAD",
+          "cells": [
+            "BRT",
+            {
+              "mean": 80.05,
+              "sample_sd": 0.71,
+              "mean_text": "80.05",
+              "sd_text": "0.71"
+            },
+            {
+              "mean": 80.05,
+              "sample_sd": 0.71,
+              "mean_text": "80.05",
+              "sd_text": "0.71"
+            },
+            {
+              "mean": 68.25,
+              "sample_sd": 2.26,
+              "mean_text": "68.25",
+              "sd_text": "2.26"
+            },
+            {
+              "mean": 68.25,
+              "sample_sd": 2.26,
+              "mean_text": "68.25",
+              "sd_text": "2.26"
+            }
+          ]
+        },
+        {
+          "dataset": "TMCAD",
+          "cells": [
+            "FoV-Net",
+            {
+              "mean": 81.61,
+              "sample_sd": 1.82,
+              "mean_text": "81.61",
+              "sd_text": "1.82"
+            },
+            {
+              "mean": 76.26,
+              "sample_sd": 2.03,
+              "mean_text": "76.26",
+              "sd_text": "2.03"
+            },
+            {
+              "mean": 81.61,
+              "sample_sd": 1.82,
+              "mean_text": "81.61",
+              "sd_text": "1.82"
+            },
+            {
+              "mean": 76.26,
+              "sample_sd": 2.03,
+              "mean_text": "76.26",
+              "sd_text": "2.03"
+            }
+          ]
+        },
+        {
+          "dataset": "TMCAD",
+          "cells": [
+            "Gauge-BRep",
+            {
+              "mean": 86.66,
+              "sample_sd": 0.55,
+              "mean_text": "86.66",
+              "sd_text": "0.55"
+            },
+            {
+              "mean": 86.66,
+              "sample_sd": 0.55,
+              "mean_text": "86.66",
+              "sd_text": "0.55"
+            },
+            {
+              "mean": 86.65,
+              "sample_sd": 0.52,
+              "mean_text": "86.65",
+              "sd_text": "0.52"
+            },
+            {
+              "mean": 86.65,
+              "sample_sd": 0.52,
+              "mean_text": "86.65",
+              "sd_text": "0.52"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "tab:segmentation",
+      "rows": [
+        {
+          "dataset": "Fusion360 Gallery",
+          "cells": [
+            "UV-Net",
+            {
+              "mean": 93.19,
+              "sample_sd": 0.13,
+              "mean_text": "93.19",
+              "sd_text": "0.13"
+            },
+            {
+              "mean": 74.67,
+              "sample_sd": 0.2,
+              "mean_text": "74.67",
+              "sd_text": "0.20"
+            },
+            {
+              "mean": 81.24,
+              "sample_sd": 0.72,
+              "mean_text": "81.24",
+              "sd_text": "0.72"
+            },
+            {
+              "mean": 55.58,
+              "sample_sd": 0.81,
+              "mean_text": "55.58",
+              "sd_text": "0.81"
+            },
+            {
+              "mean": 77.03,
+              "sample_sd": 1.72,
+              "mean_text": "77.03",
+              "sd_text": "1.72"
+            },
+            {
+              "mean": 46.4,
+              "sample_sd": 1.67,
+              "mean_text": "46.40",
+              "sd_text": "1.67"
+            },
+            {
+              "mean": 69.51,
+              "sample_sd": 2.61,
+              "mean_text": "69.51",
+              "sd_text": "2.61"
+            },
+            {
+              "mean": 37.7,
+              "sample_sd": 1.76,
+              "mean_text": "37.70",
+              "sd_text": "1.76"
+            }
+          ]
+        },
+        {
+          "dataset": "Fusion360 Gallery",
+          "cells": [
+            "AAGNet",
+            {
+              "mean": 91.53,
+              "sample_sd": 0.31,
+              "mean_text": "91.53",
+              "sd_text": "0.31"
+            },
+            {
+              "mean": 75.72,
+              "sample_sd": 0.69,
+              "mean_text": "75.72",
+              "sd_text": "0.69"
+            },
+            {
+              "mean": 64.6,
+              "sample_sd": 0.75,
+              "mean_text": "64.60",
+              "sd_text": "0.75"
+            },
+            {
+              "mean": 41.31,
+              "sample_sd": 0.36,
+              "mean_text": "41.31",
+              "sd_text": "0.36"
+            },
+            {
+              "mean": 79.86,
+              "sample_sd": 0.36,
+              "mean_text": "79.86",
+              "sd_text": "0.36"
+            },
+            {
+              "mean": 52.62,
+              "sample_sd": 0.59,
+              "mean_text": "52.62",
+              "sd_text": "0.59"
+            },
+            {
+              "mean": 66.04,
+              "sample_sd": 0.49,
+              "mean_text": "66.04",
+              "sd_text": "0.49"
+            },
+            {
+              "mean": 40.67,
+              "sample_sd": 0.78,
+              "mean_text": "40.67",
+              "sd_text": "0.78"
+            }
+          ]
+        },
+        {
+          "dataset": "Fusion360 Gallery",
+          "cells": [
+            "UV-Net (aug)",
+            {
+              "mean": 89.67,
+              "sample_sd": 0.48,
+              "mean_text": "89.67",
+              "sd_text": "0.48"
+            },
+            {
+              "mean": 67.55,
+              "sample_sd": 1.2,
+              "mean_text": "67.55",
+              "sd_text": "1.20"
+            },
+            {
+              "mean": 82.19,
+              "sample_sd": 0.55,
+              "mean_text": "82.19",
+              "sd_text": "0.55"
+            },
+            {
+              "mean": 55.26,
+              "sample_sd": 0.78,
+              "mean_text": "55.26",
+              "sd_text": "0.78"
+            },
+            {
+              "mean": 89.41,
+              "sample_sd": 0.48,
+              "mean_text": "89.41",
+              "sd_text": "0.48"
+            },
+            {
+              "mean": 67.14,
+              "sample_sd": 1.44,
+              "mean_text": "67.14",
+              "sd_text": "1.44"
+            },
+            {
+              "mean": 81.99,
+              "sample_sd": 0.42,
+              "mean_text": "81.99",
+              "sd_text": "0.42"
+            },
+            {
+              "mean": 55.19,
+              "sample_sd": 0.85,
+              "mean_text": "55.19",
+              "sd_text": "0.85"
+            }
+          ]
+        },
+        {
+          "dataset": "Fusion360 Gallery",
+          "cells": [
+            "AAGNet (aug)",
+            {
+              "mean": 84.62,
+              "sample_sd": 0.43,
+              "mean_text": "84.62",
+              "sd_text": "0.43"
+            },
+            {
+              "mean": 60.56,
+              "sample_sd": 1.53,
+              "mean_text": "60.56",
+              "sd_text": "1.53"
+            },
+            {
+              "mean": 70.09,
+              "sample_sd": 0.87,
+              "mean_text": "70.09",
+              "sd_text": "0.87"
+            },
+            {
+              "mean": 48.59,
+              "sample_sd": 1.07,
+              "mean_text": "48.59",
+              "sd_text": "1.07"
+            },
+            {
+              "mean": 84.68,
+              "sample_sd": 0.65,
+              "mean_text": "84.68",
+              "sd_text": "0.65"
+            },
+            {
+              "mean": 60.89,
+              "sample_sd": 1.71,
+              "mean_text": "60.89",
+              "sd_text": "1.71"
+            },
+            {
+              "mean": 70.11,
+              "sample_sd": 0.89,
+              "mean_text": "70.11",
+              "sd_text": "0.89"
+            },
+            {
+              "mean": 48.54,
+              "sample_sd": 1.1,
+              "mean_text": "48.54",
+              "sd_text": "1.10"
+            }
+          ]
+        },
+        {
+          "dataset": "Fusion360 Gallery",
+          "cells": [
+            "BRT",
+            {
+              "mean": 95.63,
+              "sample_sd": 0.15,
+              "mean_text": "95.63",
+              "sd_text": "0.15"
+            },
+            {
+              "mean": 79.72,
+              "sample_sd": 0.61,
+              "mean_text": "79.72",
+              "sd_text": "0.61"
+            },
+            {
+              "mean": 95.63,
+              "sample_sd": 0.15,
+              "mean_text": "95.63",
+              "sd_text": "0.15"
+            },
+            {
+              "mean": 79.72,
+              "sample_sd": 0.61,
+              "mean_text": "79.72",
+              "sd_text": "0.61"
+            },
+            {
+              "mean": 86.01,
+              "sample_sd": 0.86,
+              "mean_text": "86.01",
+              "sd_text": "0.86"
+            },
+            {
+              "mean": 56.07,
+              "sample_sd": 1.26,
+              "mean_text": "56.07",
+              "sd_text": "1.26"
+            },
+            {
+              "mean": 86.01,
+              "sample_sd": 0.86,
+              "mean_text": "86.01",
+              "sd_text": "0.86"
+            },
+            {
+              "mean": 56.07,
+              "sample_sd": 1.26,
+              "mean_text": "56.07",
+              "sd_text": "1.26"
+            }
+          ]
+        },
+        {
+          "dataset": "Fusion360 Gallery",
+          "cells": [
+            "BRepFormer",
+            {
+              "mean": 94.06,
+              "sample_sd": 0.35,
+              "mean_text": "94.06",
+              "sd_text": "0.35"
+            },
+            {
+              "mean": 79.9,
+              "sample_sd": 1.35,
+              "mean_text": "79.90",
+              "sd_text": "1.35"
+            },
+            {
+              "mean": 85.32,
+              "sample_sd": 1.56,
+              "mean_text": "85.32",
+              "sd_text": "1.56"
+            },
+            {
+              "mean": 64.77,
+              "sample_sd": 1.89,
+              "mean_text": "64.77",
+              "sd_text": "1.89"
+            },
+            {
+              "mean": 88.09,
+              "sample_sd": 0.5,
+              "mean_text": "88.09",
+              "sd_text": "0.50"
+            },
+            {
+              "mean": 66.57,
+              "sample_sd": 0.97,
+              "mean_text": "66.57",
+              "sd_text": "0.97"
+            },
+            {
+              "mean": 87.07,
+              "sample_sd": 1.17,
+              "mean_text": "87.07",
+              "sd_text": "1.17"
+            },
+            {
+              "mean": 66.34,
+              "sample_sd": 1.29,
+              "mean_text": "66.34",
+              "sd_text": "1.29"
+            }
+          ]
+        },
+        {
+          "dataset": "Fusion360 Gallery",
+          "cells": [
+            "FoV-Net",
+            {
+              "mean": 92.83,
+              "sample_sd": 0.32,
+              "mean_text": "92.83",
+              "sd_text": "0.32"
+            },
+            {
+              "mean": 76.09,
+              "sample_sd": 0.69,
+              "mean_text": "76.09",
+              "sd_text": "0.69"
+            },
+            {
+              "mean": 49.86,
+              "sample_sd": 3.43,
+              "mean_text": "49.86",
+              "sd_text": "3.43"
+            },
+            {
+              "mean": 34.72,
+              "sample_sd": 2.9,
+              "mean_text": "34.72",
+              "sd_text": "2.90"
+            },
+            {
+              "mean": 92.83,
+              "sample_sd": 0.32,
+              "mean_text": "92.83",
+              "sd_text": "0.32"
+            },
+            {
+              "mean": 76.09,
+              "sample_sd": 0.69,
+              "mean_text": "76.09",
+              "sd_text": "0.69"
+            },
+            {
+              "mean": 49.86,
+              "sample_sd": 3.43,
+              "mean_text": "49.86",
+              "sd_text": "3.43"
+            },
+            {
+              "mean": 34.72,
+              "sample_sd": 2.9,
+              "mean_text": "34.72",
+              "sd_text": "2.90"
+            }
+          ]
+        },
+        {
+          "dataset": "Fusion360 Gallery",
+          "cells": [
+            "Gauge-BRep",
+            {
+              "mean": 93.72,
+              "sample_sd": 0.09,
+              "mean_text": "93.72",
+              "sd_text": "0.09"
+            },
+            {
+              "mean": 77.91,
+              "sample_sd": 0.67,
+              "mean_text": "77.91",
+              "sd_text": "0.67"
+            },
+            {
+              "mean": 93.72,
+              "sample_sd": 0.09,
+              "mean_text": "93.72",
+              "sd_text": "0.09"
+            },
+            {
+              "mean": 77.91,
+              "sample_sd": 0.67,
+              "mean_text": "77.91",
+              "sd_text": "0.67"
+            },
+            {
+              "mean": 93.72,
+              "sample_sd": 0.09,
+              "mean_text": "93.72",
+              "sd_text": "0.09"
+            },
+            {
+              "mean": 77.91,
+              "sample_sd": 0.67,
+              "mean_text": "77.91",
+              "sd_text": "0.67"
+            },
+            {
+              "mean": 93.72,
+              "sample_sd": 0.09,
+              "mean_text": "93.72",
+              "sd_text": "0.09"
+            },
+            {
+              "mean": 77.91,
+              "sample_sd": 0.67,
+              "mean_text": "77.91",
+              "sd_text": "0.67"
+            }
+          ]
+        },
+        {
+          "dataset": "MFCAD++",
+          "cells": [
+            "UV-Net",
+            {
+              "mean": 99.04,
+              "sample_sd": 0.02,
+              "mean_text": "99.04",
+              "sd_text": "0.02"
+            },
+            {
+              "mean": 96.92,
+              "sample_sd": 0.07,
+              "mean_text": "96.92",
+              "sd_text": "0.07"
+            },
+            {
+              "mean": 96.62,
+              "sample_sd": 0.6,
+              "mean_text": "96.62",
+              "sd_text": "0.60"
+            },
+            {
+              "mean": 90.33,
+              "sample_sd": 1.27,
+              "mean_text": "90.33",
+              "sd_text": "1.27"
+            },
+            {
+              "mean": 28.93,
+              "sample_sd": 2.73,
+              "mean_text": "28.93",
+              "sd_text": "2.73"
+            },
+            {
+              "mean": 15.03,
+              "sample_sd": 1.26,
+              "mean_text": "15.03",
+              "sd_text": "1.26"
+            },
+            {
+              "mean": 27.7,
+              "sample_sd": 2.7,
+              "mean_text": "27.70",
+              "sd_text": "2.70"
+            },
+            {
+              "mean": 13.53,
+              "sample_sd": 0.98,
+              "mean_text": "13.53",
+              "sd_text": "0.98"
+            }
+          ]
+        },
+        {
+          "dataset": "MFCAD++",
+          "cells": [
+            "AAGNet",
+            {
+              "mean": 99.51,
+              "sample_sd": 0.02,
+              "mean_text": "99.51",
+              "sd_text": "0.02"
+            },
+            {
+              "mean": 98.66,
+              "sample_sd": 0.06,
+              "mean_text": "98.66",
+              "sd_text": "0.06"
+            },
+            {
+              "mean": 96.63,
+              "sample_sd": 1.19,
+              "mean_text": "96.63",
+              "sd_text": "1.19"
+            },
+            {
+              "mean": 93.16,
+              "sample_sd": 1.59,
+              "mean_text": "93.16",
+              "sd_text": "1.59"
+            },
+            {
+              "mean": 76.42,
+              "sample_sd": 6.02,
+              "mean_text": "76.42",
+              "sd_text": "6.02"
+            },
+            {
+              "mean": 62.7,
+              "sample_sd": 3.88,
+              "mean_text": "62.70",
+              "sd_text": "3.88"
+            },
+            {
+              "mean": 69.29,
+              "sample_sd": 5.94,
+              "mean_text": "69.29",
+              "sd_text": "5.94"
+            },
+            {
+              "mean": 55.32,
+              "sample_sd": 2.96,
+              "mean_text": "55.32",
+              "sd_text": "2.96"
+            }
+          ]
+        },
+        {
+          "dataset": "MFCAD++",
+          "cells": [
+            "UV-Net (aug)",
+            {
+              "mean": 98.53,
+              "sample_sd": 0.04,
+              "mean_text": "98.53",
+              "sd_text": "0.04"
+            },
+            {
+              "mean": 95.21,
+              "sample_sd": 0.14,
+              "mean_text": "95.21",
+              "sd_text": "0.14"
+            },
+            {
+              "mean": 97.84,
+              "sample_sd": 0.61,
+              "mean_text": "97.84",
+              "sd_text": "0.61"
+            },
+            {
+              "mean": 93.76,
+              "sample_sd": 1.17,
+              "mean_text": "93.76",
+              "sd_text": "1.17"
+            },
+            {
+              "mean": 98.52,
+              "sample_sd": 0.03,
+              "mean_text": "98.52",
+              "sd_text": "0.03"
+            },
+            {
+              "mean": 95.19,
+              "sample_sd": 0.1,
+              "mean_text": "95.19",
+              "sd_text": "0.10"
+            },
+            {
+              "mean": 97.84,
+              "sample_sd": 0.61,
+              "mean_text": "97.84",
+              "sd_text": "0.61"
+            },
+            {
+              "mean": 93.75,
+              "sample_sd": 1.2,
+              "mean_text": "93.75",
+              "sd_text": "1.20"
+            }
+          ]
+        },
+        {
+          "dataset": "MFCAD++",
+          "cells": [
+            "AAGNet (aug)",
+            {
+              "mean": 99.24,
+              "sample_sd": 0.02,
+              "mean_text": "99.24",
+              "sd_text": "0.02"
+            },
+            {
+              "mean": 97.83,
+              "sample_sd": 0.06,
+              "mean_text": "97.83",
+              "sd_text": "0.06"
+            },
+            {
+              "mean": 93.03,
+              "sample_sd": 1.13,
+              "mean_text": "93.03",
+              "sd_text": "1.13"
+            },
+            {
+              "mean": 88.63,
+              "sample_sd": 1.11,
+              "mean_text": "88.63",
+              "sd_text": "1.11"
+            },
+            {
+              "mean": 99.24,
+              "sample_sd": 0.02,
+              "mean_text": "99.24",
+              "sd_text": "0.02"
+            },
+            {
+              "mean": 97.84,
+              "sample_sd": 0.05,
+              "mean_text": "97.84",
+              "sd_text": "0.05"
+            },
+            {
+              "mean": 93.05,
+              "sample_sd": 1.1,
+              "mean_text": "93.05",
+              "sd_text": "1.10"
+            },
+            {
+              "mean": 88.64,
+              "sample_sd": 1.09,
+              "mean_text": "88.64",
+              "sd_text": "1.09"
+            }
+          ]
+        },
+        {
+          "dataset": "MFCAD++",
+          "cells": [
+            "BRT",
+            {
+              "mean": 98.18,
+              "sample_sd": 0.05,
+              "mean_text": "98.18",
+              "sd_text": "0.05"
+            },
+            {
+              "mean": 95.34,
+              "sample_sd": 0.12,
+              "mean_text": "95.34",
+              "sd_text": "0.12"
+            },
+            {
+              "mean": 98.18,
+              "sample_sd": 0.05,
+              "mean_text": "98.18",
+              "sd_text": "0.05"
+            },
+            {
+              "mean": 95.34,
+              "sample_sd": 0.12,
+              "mean_text": "95.34",
+              "sd_text": "0.12"
+            },
+            {
+              "mean": 39.57,
+              "sample_sd": 3.96,
+              "mean_text": "39.57",
+              "sd_text": "3.96"
+            },
+            {
+              "mean": 28.87,
+              "sample_sd": 3.67,
+              "mean_text": "28.87",
+              "sd_text": "3.67"
+            },
+            {
+              "mean": 39.57,
+              "sample_sd": 3.96,
+              "mean_text": "39.57",
+              "sd_text": "3.96"
+            },
+            {
+              "mean": 28.87,
+              "sample_sd": 3.67,
+              "mean_text": "28.87",
+              "sd_text": "3.67"
+            }
+          ]
+        },
+        {
+          "dataset": "MFCAD++",
+          "cells": [
+            "BRepFormer",
+            {
+              "mean": 99.7,
+              "sample_sd": 0.02,
+              "mean_text": "99.70",
+              "sd_text": "0.02"
+            },
+            {
+              "mean": 99.13,
+              "sample_sd": 0.05,
+              "mean_text": "99.13",
+              "sd_text": "0.05"
+            },
+            {
+              "mean": 99.49,
+              "sample_sd": 0.07,
+              "mean_text": "99.49",
+              "sd_text": "0.07"
+            },
+            {
+              "mean": 98.2,
+              "sample_sd": 0.26,
+              "mean_text": "98.20",
+              "sd_text": "0.26"
+            },
+            {
+              "mean": 96.93,
+              "sample_sd": 2.32,
+              "mean_text": "96.93",
+              "sd_text": "2.32"
+            },
+            {
+              "mean": 92.45,
+              "sample_sd": 4.01,
+              "mean_text": "92.45",
+              "sd_text": "4.01"
+            },
+            {
+              "mean": 96.73,
+              "sample_sd": 2.15,
+              "mean_text": "96.73",
+              "sd_text": "2.15"
+            },
+            {
+              "mean": 91.57,
+              "sample_sd": 3.77,
+              "mean_text": "91.57",
+              "sd_text": "3.77"
+            }
+          ]
+        },
+        {
+          "dataset": "MFCAD++",
+          "cells": [
+            "FoV-Net",
+            {
+              "mean": 99.2,
+              "sample_sd": 0.08,
+              "mean_text": "99.20",
+              "sd_text": "0.08"
+            },
+            {
+              "mean": 97.43,
+              "sample_sd": 0.27,
+              "mean_text": "97.43",
+              "sd_text": "0.27"
+            },
+            {
+              "mean": 88.21,
+              "sample_sd": 2.0,
+              "mean_text": "88.21",
+              "sd_text": "2.00"
+            },
+            {
+              "mean": 70.06,
+              "sample_sd": 3.65,
+              "mean_text": "70.06",
+              "sd_text": "3.65"
+            },
+            {
+              "mean": 99.2,
+              "sample_sd": 0.08,
+              "mean_text": "99.20",
+              "sd_text": "0.08"
+            },
+            {
+              "mean": 97.43,
+              "sample_sd": 0.27,
+              "mean_text": "97.43",
+              "sd_text": "0.27"
+            },
+            {
+              "mean": 88.21,
+              "sample_sd": 2.0,
+              "mean_text": "88.21",
+              "sd_text": "2.00"
+            },
+            {
+              "mean": 70.06,
+              "sample_sd": 3.65,
+              "mean_text": "70.06",
+              "sd_text": "3.65"
+            }
+          ]
+        },
+        {
+          "dataset": "MFCAD++",
+          "cells": [
+            "Gauge-BRep",
+            {
+              "mean": 99.61,
+              "sample_sd": 0.01,
+              "mean_text": "99.61",
+              "sd_text": "0.01"
+            },
+            {
+              "mean": 98.81,
+              "sample_sd": 0.07,
+              "mean_text": "98.81",
+              "sd_text": "0.07"
+            },
+            {
+              "mean": 99.61,
+              "sample_sd": 0.01,
+              "mean_text": "99.61",
+              "sd_text": "0.01"
+            },
+            {
+              "mean": 98.81,
+              "sample_sd": 0.07,
+              "mean_text": "98.81",
+              "sd_text": "0.07"
+            },
+            {
+              "mean": 99.6,
+              "sample_sd": 0.01,
+              "mean_text": "99.60",
+              "sd_text": "0.01"
+            },
+            {
+              "mean": 98.81,
+              "sample_sd": 0.07,
+              "mean_text": "98.81",
+              "sd_text": "0.07"
+            },
+            {
+              "mean": 99.6,
+              "sample_sd": 0.01,
+              "mean_text": "99.60",
+              "sd_text": "0.01"
+            },
+            {
+              "mean": 98.81,
+              "sample_sd": 0.07,
+              "mean_text": "98.81",
+              "sd_text": "0.07"
+            }
+          ]
+        },
+        {
+          "dataset": "MFInstSeg",
+          "cells": [
+            "UV-Net",
+            {
+              "mean": 98.99,
+              "sample_sd": 0.06,
+              "mean_text": "98.99",
+              "sd_text": "0.06"
+            },
+            {
+              "mean": 96.67,
+              "sample_sd": 0.22,
+              "mean_text": "96.67",
+              "sd_text": "0.22"
+            },
+            {
+              "mean": 97.35,
+              "sample_sd": 0.42,
+              "mean_text": "97.35",
+              "sd_text": "0.42"
+            },
+            {
+              "mean": 91.68,
+              "sample_sd": 1.05,
+              "mean_text": "91.68",
+              "sd_text": "1.05"
+            },
+            {
+              "mean": 30.51,
+              "sample_sd": 2.8,
+              "mean_text": "30.51",
+              "sd_text": "2.80"
+            },
+            {
+              "mean": 14.08,
+              "sample_sd": 0.97,
+              "mean_text": "14.08",
+              "sd_text": "0.97"
+            },
+            {
+              "mean": 29.6,
+              "sample_sd": 3.11,
+              "mean_text": "29.60",
+              "sd_text": "3.11"
+            },
+            {
+              "mean": 13.04,
+              "sample_sd": 1.04,
+              "mean_text": "13.04",
+              "sd_text": "1.04"
+            }
+          ]
+        },
+        {
+          "dataset": "MFInstSeg",
+          "cells": [
+            "AAGNet",
+            {
+              "mean": 99.4,
+              "sample_sd": 0.03,
+              "mean_text": "99.40",
+              "sd_text": "0.03"
+            },
+            {
+              "mean": 98.17,
+              "sample_sd": 0.09,
+              "mean_text": "98.17",
+              "sd_text": "0.09"
+            },
+            {
+              "mean": 94.69,
+              "sample_sd": 3.4,
+              "mean_text": "94.69",
+              "sd_text": "3.40"
+            },
+            {
+              "mean": 88.17,
+              "sample_sd": 5.24,
+              "mean_text": "88.17",
+              "sd_text": "5.24"
+            },
+            {
+              "mean": 68.87,
+              "sample_sd": 8.37,
+              "mean_text": "68.87",
+              "sd_text": "8.37"
+            },
+            {
+              "mean": 50.81,
+              "sample_sd": 7.1,
+              "mean_text": "50.81",
+              "sd_text": "7.10"
+            },
+            {
+              "mean": 62.03,
+              "sample_sd": 6.34,
+              "mean_text": "62.03",
+              "sd_text": "6.34"
+            },
+            {
+              "mean": 43.2,
+              "sample_sd": 5.55,
+              "mean_text": "43.20",
+              "sd_text": "5.55"
+            }
+          ]
+        },
+        {
+          "dataset": "MFInstSeg",
+          "cells": [
+            "UV-Net (aug)",
+            {
+              "mean": 98.49,
+              "sample_sd": 0.06,
+              "mean_text": "98.49",
+              "sd_text": "0.06"
+            },
+            {
+              "mean": 94.96,
+              "sample_sd": 0.26,
+              "mean_text": "94.96",
+              "sd_text": "0.26"
+            },
+            {
+              "mean": 98.48,
+              "sample_sd": 0.05,
+              "mean_text": "98.48",
+              "sd_text": "0.05"
+            },
+            {
+              "mean": 94.91,
+              "sample_sd": 0.24,
+              "mean_text": "94.91",
+              "sd_text": "0.24"
+            },
+            {
+              "mean": 98.49,
+              "sample_sd": 0.06,
+              "mean_text": "98.49",
+              "sd_text": "0.06"
+            },
+            {
+              "mean": 94.95,
+              "sample_sd": 0.21,
+              "mean_text": "94.95",
+              "sd_text": "0.21"
+            },
+            {
+              "mean": 98.47,
+              "sample_sd": 0.05,
+              "mean_text": "98.47",
+              "sd_text": "0.05"
+            },
+            {
+              "mean": 94.88,
+              "sample_sd": 0.19,
+              "mean_text": "94.88",
+              "sd_text": "0.19"
+            }
+          ]
+        },
+        {
+          "dataset": "MFInstSeg",
+          "cells": [
+            "AAGNet (aug)",
+            {
+              "mean": 98.7,
+              "sample_sd": 0.13,
+              "mean_text": "98.70",
+              "sd_text": "0.13"
+            },
+            {
+              "mean": 96.11,
+              "sample_sd": 0.36,
+              "mean_text": "96.11",
+              "sd_text": "0.36"
+            },
+            {
+              "mean": 90.38,
+              "sample_sd": 2.91,
+              "mean_text": "90.38",
+              "sd_text": "2.91"
+            },
+            {
+              "mean": 82.57,
+              "sample_sd": 3.26,
+              "mean_text": "82.57",
+              "sd_text": "3.26"
+            },
+            {
+              "mean": 98.7,
+              "sample_sd": 0.13,
+              "mean_text": "98.70",
+              "sd_text": "0.13"
+            },
+            {
+              "mean": 96.13,
+              "sample_sd": 0.35,
+              "mean_text": "96.13",
+              "sd_text": "0.35"
+            },
+            {
+              "mean": 90.41,
+              "sample_sd": 2.89,
+              "mean_text": "90.41",
+              "sd_text": "2.89"
+            },
+            {
+              "mean": 82.61,
+              "sample_sd": 3.24,
+              "mean_text": "82.61",
+              "sd_text": "3.24"
+            }
+          ]
+        },
+        {
+          "dataset": "MFInstSeg",
+          "cells": [
+            "BRT",
+            {
+              "mean": 98.08,
+              "sample_sd": 0.07,
+              "mean_text": "98.08",
+              "sd_text": "0.07"
+            },
+            {
+              "mean": 94.55,
+              "sample_sd": 0.25,
+              "mean_text": "94.55",
+              "sd_text": "0.25"
+            },
+            {
+              "mean": 98.08,
+              "sample_sd": 0.07,
+              "mean_text": "98.08",
+              "sd_text": "0.07"
+            },
+            {
+              "mean": 94.55,
+              "sample_sd": 0.25,
+              "mean_text": "94.55",
+              "sd_text": "0.25"
+            },
+            {
+              "mean": 40.76,
+              "sample_sd": 3.57,
+              "mean_text": "40.76",
+              "sd_text": "3.57"
+            },
+            {
+              "mean": 29.45,
+              "sample_sd": 4.05,
+              "mean_text": "29.45",
+              "sd_text": "4.05"
+            },
+            {
+              "mean": 40.76,
+              "sample_sd": 3.57,
+              "mean_text": "40.76",
+              "sd_text": "3.57"
+            },
+            {
+              "mean": 29.45,
+              "sample_sd": 4.05,
+              "mean_text": "29.45",
+              "sd_text": "4.05"
+            }
+          ]
+        },
+        {
+          "dataset": "MFInstSeg",
+          "cells": [
+            "BRepFormer",
+            {
+              "mean": 99.68,
+              "sample_sd": 0.04,
+              "mean_text": "99.68",
+              "sd_text": "0.04"
+            },
+            {
+              "mean": 98.94,
+              "sample_sd": 0.1,
+              "mean_text": "98.94",
+              "sd_text": "0.10"
+            },
+            {
+              "mean": 99.62,
+              "sample_sd": 0.05,
+              "mean_text": "99.62",
+              "sd_text": "0.05"
+            },
+            {
+              "mean": 98.66,
+              "sample_sd": 0.14,
+              "mean_text": "98.66",
+              "sd_text": "0.14"
+            },
+            {
+              "mean": 98.29,
+              "sample_sd": 1.57,
+              "mean_text": "98.29",
+              "sd_text": "1.57"
+            },
+            {
+              "mean": 95.32,
+              "sample_sd": 3.82,
+              "mean_text": "95.32",
+              "sd_text": "3.82"
+            },
+            {
+              "mean": 98.34,
+              "sample_sd": 1.44,
+              "mean_text": "98.34",
+              "sd_text": "1.44"
+            },
+            {
+              "mean": 95.19,
+              "sample_sd": 3.63,
+              "mean_text": "95.19",
+              "sd_text": "3.63"
+            }
+          ]
+        },
+        {
+          "dataset": "MFInstSeg",
+          "cells": [
+            "FoV-Net",
+            {
+              "mean": 99.16,
+              "sample_sd": 0.03,
+              "mean_text": "99.16",
+              "sd_text": "0.03"
+            },
+            {
+              "mean": 97.12,
+              "sample_sd": 0.13,
+              "mean_text": "97.12",
+              "sd_text": "0.13"
+            },
+            {
+              "mean": 88.21,
+              "sample_sd": 3.21,
+              "mean_text": "88.21",
+              "sd_text": "3.21"
+            },
+            {
+              "mean": 70.81,
+              "sample_sd": 6.52,
+              "mean_text": "70.81",
+              "sd_text": "6.52"
+            },
+            {
+              "mean": 99.16,
+              "sample_sd": 0.03,
+              "mean_text": "99.16",
+              "sd_text": "0.03"
+            },
+            {
+              "mean": 97.12,
+              "sample_sd": 0.13,
+              "mean_text": "97.12",
+              "sd_text": "0.13"
+            },
+            {
+              "mean": 88.21,
+              "sample_sd": 3.21,
+              "mean_text": "88.21",
+              "sd_text": "3.21"
+            },
+            {
+              "mean": 70.81,
+              "sample_sd": 6.52,
+              "mean_text": "70.81",
+              "sd_text": "6.52"
+            }
+          ]
+        },
+        {
+          "dataset": "MFInstSeg",
+          "cells": [
+            "Gauge-BRep",
+            {
+              "mean": 99.65,
+              "sample_sd": 0.01,
+              "mean_text": "99.65",
+              "sd_text": "0.01"
+            },
+            {
+              "mean": 98.78,
+              "sample_sd": 0.04,
+              "mean_text": "98.78",
+              "sd_text": "0.04"
+            },
+            {
+              "mean": 99.65,
+              "sample_sd": 0.01,
+              "mean_text": "99.65",
+              "sd_text": "0.01"
+            },
+            {
+              "mean": 98.78,
+              "sample_sd": 0.04,
+              "mean_text": "98.78",
+              "sd_text": "0.04"
+            },
+            {
+              "mean": 99.65,
+              "sample_sd": 0.01,
+              "mean_text": "99.65",
+              "sd_text": "0.01"
+            },
+            {
+              "mean": 98.78,
+              "sample_sd": 0.04,
+              "mean_text": "98.78",
+              "sd_text": "0.04"
+            },
+            {
+              "mean": 99.65,
+              "sample_sd": 0.01,
+              "mean_text": "99.65",
+              "sd_text": "0.01"
+            },
+            {
+              "mean": 98.78,
+              "sample_sd": 0.04,
+              "mean_text": "98.78",
+              "sd_text": "0.04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "tab:ablation",
+      "rows": [
+        {
+          "dataset": null,
+          "cells": [
+            "M00",
+            "Full Gauge-BRep",
+            {
+              "mean": 96.29,
+              "sample_sd": 0.13,
+              "mean_text": "96.29",
+              "sd_text": "0.13"
+            },
+            {
+              "mean": 96.29,
+              "sample_sd": 0.13,
+              "mean_text": "96.29",
+              "sd_text": "0.13"
+            },
+            {
+              "mean": 96.29,
+              "sample_sd": 0.14,
+              "mean_text": "96.29",
+              "sd_text": "0.14"
+            },
+            {
+              "mean": 96.29,
+              "sample_sd": 0.14,
+              "mean_text": "96.29",
+              "sd_text": "0.14"
+            },
+            {
+              "mean": 77.91,
+              "sample_sd": 0.67,
+              "mean_text": "77.91",
+              "sd_text": "0.67"
+            },
+            {
+              "mean": 77.91,
+              "sample_sd": 0.67,
+              "mean_text": "77.91",
+              "sd_text": "0.67"
+            },
+            {
+              "mean": 77.91,
+              "sample_sd": 0.67,
+              "mean_text": "77.91",
+              "sd_text": "0.67"
+            },
+            {
+              "mean": 77.91,
+              "sample_sd": 0.67,
+              "mean_text": "77.91",
+              "sd_text": "0.67"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "M01",
+            "Single view, local frame",
+            {
+              "mean": 96.55,
+              "sample_sd": 0.12,
+              "mean_text": "96.55",
+              "sd_text": "0.12"
+            },
+            {
+              "mean": 85.55,
+              "sample_sd": 1.77,
+              "mean_text": "85.55",
+              "sd_text": "1.77"
+            },
+            {
+              "mean": 96.55,
+              "sample_sd": 0.12,
+              "mean_text": "96.55",
+              "sd_text": "0.12"
+            },
+            {
+              "mean": 85.55,
+              "sample_sd": 1.78,
+              "mean_text": "85.55",
+              "sd_text": "1.78"
+            },
+            {
+              "mean": 81.32,
+              "sample_sd": 1.01,
+              "mean_text": "81.32",
+              "sd_text": "1.01"
+            },
+            {
+              "mean": 42.49,
+              "sample_sd": 1.13,
+              "mean_text": "42.49",
+              "sd_text": "1.13"
+            },
+            {
+              "mean": 81.32,
+              "sample_sd": 1.0,
+              "mean_text": "81.32",
+              "sd_text": "1.00"
+            },
+            {
+              "mean": 42.49,
+              "sample_sd": 1.13,
+              "mean_text": "42.49",
+              "sd_text": "1.13"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "M02",
+            "Full orbit, global UV",
+            {
+              "mean": 97.55,
+              "sample_sd": 0.08,
+              "mean_text": "97.55",
+              "sd_text": "0.08"
+            },
+            {
+              "mean": 97.55,
+              "sample_sd": 0.08,
+              "mean_text": "97.55",
+              "sd_text": "0.08"
+            },
+            {
+              "mean": 25.06,
+              "sample_sd": 0.97,
+              "mean_text": "25.06",
+              "sd_text": "0.97"
+            },
+            {
+              "mean": 25.06,
+              "sample_sd": 0.97,
+              "mean_text": "25.06",
+              "sd_text": "0.97"
+            },
+            {
+              "mean": 79.05,
+              "sample_sd": 0.84,
+              "mean_text": "79.05",
+              "sd_text": "0.84"
+            },
+            {
+              "mean": 79.05,
+              "sample_sd": 0.84,
+              "mean_text": "79.05",
+              "sd_text": "0.84"
+            },
+            {
+              "mean": 73.56,
+              "sample_sd": 0.63,
+              "mean_text": "73.56",
+              "sd_text": "0.63"
+            },
+            {
+              "mean": 73.57,
+              "sample_sd": 0.63,
+              "mean_text": "73.57",
+              "sd_text": "0.63"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "M03",
+            "Single view, global UV",
+            {
+              "mean": 97.54,
+              "sample_sd": 0.06,
+              "mean_text": "97.54",
+              "sd_text": "0.06"
+            },
+            {
+              "mean": 97.53,
+              "sample_sd": 0.06,
+              "mean_text": "97.53",
+              "sd_text": "0.06"
+            },
+            {
+              "mean": 26.17,
+              "sample_sd": 0.82,
+              "mean_text": "26.17",
+              "sd_text": "0.82"
+            },
+            {
+              "mean": 26.11,
+              "sample_sd": 0.77,
+              "mean_text": "26.11",
+              "sd_text": "0.77"
+            },
+            {
+              "mean": 80.28,
+              "sample_sd": 0.81,
+              "mean_text": "80.28",
+              "sd_text": "0.81"
+            },
+            {
+              "mean": 65.02,
+              "sample_sd": 1.24,
+              "mean_text": "65.02",
+              "sd_text": "1.24"
+            },
+            {
+              "mean": 66.67,
+              "sample_sd": 0.41,
+              "mean_text": "66.67",
+              "sd_text": "0.41"
+            },
+            {
+              "mean": 66.87,
+              "sample_sd": 0.44,
+              "mean_text": "66.87",
+              "sd_text": "0.44"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "M04",
+            "Mean stream only",
+            {
+              "mean": 96.27,
+              "sample_sd": 0.19,
+              "mean_text": "96.27",
+              "sd_text": "0.19"
+            },
+            {
+              "mean": 96.27,
+              "sample_sd": 0.19,
+              "mean_text": "96.27",
+              "sd_text": "0.19"
+            },
+            {
+              "mean": 96.26,
+              "sample_sd": 0.19,
+              "mean_text": "96.26",
+              "sd_text": "0.19"
+            },
+            {
+              "mean": 96.26,
+              "sample_sd": 0.19,
+              "mean_text": "96.26",
+              "sd_text": "0.19"
+            },
+            {
+              "mean": 78.39,
+              "sample_sd": 0.34,
+              "mean_text": "78.39",
+              "sd_text": "0.34"
+            },
+            {
+              "mean": 78.39,
+              "sample_sd": 0.34,
+              "mean_text": "78.39",
+              "sd_text": "0.34"
+            },
+            {
+              "mean": 78.39,
+              "sample_sd": 0.34,
+              "mean_text": "78.39",
+              "sd_text": "0.34"
+            },
+            {
+              "mean": 78.39,
+              "sample_sd": 0.34,
+              "mean_text": "78.39",
+              "sd_text": "0.34"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "M05",
+            "Mean + max (no attention)",
+            {
+              "mean": 96.15,
+              "sample_sd": 0.25,
+              "mean_text": "96.15",
+              "sd_text": "0.25"
+            },
+            {
+              "mean": 96.15,
+              "sample_sd": 0.25,
+              "mean_text": "96.15",
+              "sd_text": "0.25"
+            },
+            {
+              "mean": 96.15,
+              "sample_sd": 0.26,
+              "mean_text": "96.15",
+              "sd_text": "0.26"
+            },
+            {
+              "mean": 96.15,
+              "sample_sd": 0.26,
+              "mean_text": "96.15",
+              "sd_text": "0.26"
+            },
+            {
+              "mean": 78.37,
+              "sample_sd": 0.5,
+              "mean_text": "78.37",
+              "sd_text": "0.50"
+            },
+            {
+              "mean": 78.37,
+              "sample_sd": 0.5,
+              "mean_text": "78.37",
+              "sd_text": "0.50"
+            },
+            {
+              "mean": 78.37,
+              "sample_sd": 0.5,
+              "mean_text": "78.37",
+              "sd_text": "0.50"
+            },
+            {
+              "mean": 78.37,
+              "sample_sd": 0.5,
+              "mean_text": "78.37",
+              "sd_text": "0.50"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "M06",
+            "Mean + attention (no max)",
+            {
+              "mean": 96.19,
+              "sample_sd": 0.1,
+              "mean_text": "96.19",
+              "sd_text": "0.10"
+            },
+            {
+              "mean": 96.19,
+              "sample_sd": 0.1,
+              "mean_text": "96.19",
+              "sd_text": "0.10"
+            },
+            {
+              "mean": 96.19,
+              "sample_sd": 0.1,
+              "mean_text": "96.19",
+              "sd_text": "0.10"
+            },
+            {
+              "mean": 96.19,
+              "sample_sd": 0.1,
+              "mean_text": "96.19",
+              "sd_text": "0.10"
+            },
+            {
+              "mean": 78.07,
+              "sample_sd": 0.44,
+              "mean_text": "78.07",
+              "sd_text": "0.44"
+            },
+            {
+              "mean": 78.07,
+              "sample_sd": 0.44,
+              "mean_text": "78.07",
+              "sd_text": "0.44"
+            },
+            {
+              "mean": 78.07,
+              "sample_sd": 0.44,
+              "mean_text": "78.07",
+              "sd_text": "0.44"
+            },
+            {
+              "mean": 78.07,
+              "sample_sd": 0.44,
+              "mean_text": "78.07",
+              "sd_text": "0.44"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "M07",
+            "Full fusion, self-only query",
+            {
+              "mean": 96.15,
+              "sample_sd": 0.1,
+              "mean_text": "96.15",
+              "sd_text": "0.10"
+            },
+            {
+              "mean": 96.15,
+              "sample_sd": 0.1,
+              "mean_text": "96.15",
+              "sd_text": "0.10"
+            },
+            {
+              "mean": 96.15,
+              "sample_sd": 0.09,
+              "mean_text": "96.15",
+              "sd_text": "0.09"
+            },
+            {
+              "mean": 96.15,
+              "sample_sd": 0.09,
+              "mean_text": "96.15",
+              "sd_text": "0.09"
+            },
+            {
+              "mean": 78.22,
+              "sample_sd": 0.3,
+              "mean_text": "78.22",
+              "sd_text": "0.30"
+            },
+            {
+              "mean": 78.22,
+              "sample_sd": 0.3,
+              "mean_text": "78.22",
+              "sd_text": "0.30"
+            },
+            {
+              "mean": 78.22,
+              "sample_sd": 0.3,
+              "mean_text": "78.22",
+              "sd_text": "0.30"
+            },
+            {
+              "mean": 78.22,
+              "sample_sd": 0.3,
+              "mean_text": "78.22",
+              "sd_text": "0.30"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "M08",
+            "No geometry token or bias",
+            {
+              "mean": 95.66,
+              "sample_sd": 0.07,
+              "mean_text": "95.66",
+              "sd_text": "0.07"
+            },
+            {
+              "mean": 95.66,
+              "sample_sd": 0.07,
+              "mean_text": "95.66",
+              "sd_text": "0.07"
+            },
+            {
+              "mean": 95.66,
+              "sample_sd": 0.07,
+              "mean_text": "95.66",
+              "sd_text": "0.07"
+            },
+            {
+              "mean": 95.66,
+              "sample_sd": 0.07,
+              "mean_text": "95.66",
+              "sd_text": "0.07"
+            },
+            {
+              "mean": 77.18,
+              "sample_sd": 0.64,
+              "mean_text": "77.18",
+              "sd_text": "0.64"
+            },
+            {
+              "mean": 77.18,
+              "sample_sd": 0.64,
+              "mean_text": "77.18",
+              "sd_text": "0.64"
+            },
+            {
+              "mean": 77.18,
+              "sample_sd": 0.64,
+              "mean_text": "77.18",
+              "sd_text": "0.64"
+            },
+            {
+              "mean": 77.18,
+              "sample_sd": 0.64,
+              "mean_text": "77.18",
+              "sd_text": "0.64"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "M09",
+            "Geometry token only",
+            {
+              "mean": 95.93,
+              "sample_sd": 0.08,
+              "mean_text": "95.93",
+              "sd_text": "0.08"
+            },
+            {
+              "mean": 95.93,
+              "sample_sd": 0.08,
+              "mean_text": "95.93",
+              "sd_text": "0.08"
+            },
+            {
+              "mean": 95.93,
+              "sample_sd": 0.07,
+              "mean_text": "95.93",
+              "sd_text": "0.07"
+            },
+            {
+              "mean": 95.93,
+              "sample_sd": 0.07,
+              "mean_text": "95.93",
+              "sd_text": "0.07"
+            },
+            {
+              "mean": 77.7,
+              "sample_sd": 0.55,
+              "mean_text": "77.70",
+              "sd_text": "0.55"
+            },
+            {
+              "mean": 77.7,
+              "sample_sd": 0.55,
+              "mean_text": "77.70",
+              "sd_text": "0.55"
+            },
+            {
+              "mean": 77.7,
+              "sample_sd": 0.55,
+              "mean_text": "77.70",
+              "sd_text": "0.55"
+            },
+            {
+              "mean": 77.7,
+              "sample_sd": 0.55,
+              "mean_text": "77.70",
+              "sd_text": "0.55"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "M10",
+            "Geometry bias only",
+            {
+              "mean": 96.18,
+              "sample_sd": 0.08,
+              "mean_text": "96.18",
+              "sd_text": "0.08"
+            },
+            {
+              "mean": 96.18,
+              "sample_sd": 0.08,
+              "mean_text": "96.18",
+              "sd_text": "0.08"
+            },
+            {
+              "mean": 96.19,
+              "sample_sd": 0.09,
+              "mean_text": "96.19",
+              "sd_text": "0.09"
+            },
+            {
+              "mean": 96.19,
+              "sample_sd": 0.09,
+              "mean_text": "96.19",
+              "sd_text": "0.09"
+            },
+            {
+              "mean": 77.66,
+              "sample_sd": 0.79,
+              "mean_text": "77.66",
+              "sd_text": "0.79"
+            },
+            {
+              "mean": 77.66,
+              "sample_sd": 0.79,
+              "mean_text": "77.66",
+              "sd_text": "0.79"
+            },
+            {
+              "mean": 77.66,
+              "sample_sd": 0.79,
+              "mean_text": "77.66",
+              "sd_text": "0.79"
+            },
+            {
+              "mean": 77.66,
+              "sample_sd": 0.79,
+              "mean_text": "77.66",
+              "sd_text": "0.79"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "M11",
+            "No structural biases",
+            {
+              "mean": 96.09,
+              "sample_sd": 0.1,
+              "mean_text": "96.09",
+              "sd_text": "0.10"
+            },
+            {
+              "mean": 96.09,
+              "sample_sd": 0.1,
+              "mean_text": "96.09",
+              "sd_text": "0.10"
+            },
+            {
+              "mean": 96.09,
+              "sample_sd": 0.11,
+              "mean_text": "96.09",
+              "sd_text": "0.11"
+            },
+            {
+              "mean": 96.09,
+              "sample_sd": 0.11,
+              "mean_text": "96.09",
+              "sd_text": "0.11"
+            },
+            {
+              "mean": 77.48,
+              "sample_sd": 0.33,
+              "mean_text": "77.48",
+              "sd_text": "0.33"
+            },
+            {
+              "mean": 77.48,
+              "sample_sd": 0.33,
+              "mean_text": "77.48",
+              "sd_text": "0.33"
+            },
+            {
+              "mean": 77.48,
+              "sample_sd": 0.33,
+              "mean_text": "77.48",
+              "sd_text": "0.33"
+            },
+            {
+              "mean": 77.48,
+              "sample_sd": 0.33,
+              "mean_text": "77.48",
+              "sd_text": "0.33"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "M12",
+            "Topology bias only",
+            {
+              "mean": 96.01,
+              "sample_sd": 0.1,
+              "mean_text": "96.01",
+              "sd_text": "0.10"
+            },
+            {
+              "mean": 96.01,
+              "sample_sd": 0.1,
+              "mean_text": "96.01",
+              "sd_text": "0.10"
+            },
+            {
+              "mean": 96.01,
+              "sample_sd": 0.1,
+              "mean_text": "96.01",
+              "sd_text": "0.10"
+            },
+            {
+              "mean": 96.01,
+              "sample_sd": 0.1,
+              "mean_text": "96.01",
+              "sd_text": "0.10"
+            },
+            {
+              "mean": 77.83,
+              "sample_sd": 0.6,
+              "mean_text": "77.83",
+              "sd_text": "0.60"
+            },
+            {
+              "mean": 77.83,
+              "sample_sd": 0.6,
+              "mean_text": "77.83",
+              "sd_text": "0.60"
+            },
+            {
+              "mean": 77.83,
+              "sample_sd": 0.6,
+              "mean_text": "77.83",
+              "sd_text": "0.60"
+            },
+            {
+              "mean": 77.83,
+              "sample_sd": 0.6,
+              "mean_text": "77.83",
+              "sd_text": "0.60"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "M13",
+            "Visibility bias only",
+            {
+              "mean": 96.23,
+              "sample_sd": 0.13,
+              "mean_text": "96.23",
+              "sd_text": "0.13"
+            },
+            {
+              "mean": 96.23,
+              "sample_sd": 0.13,
+              "mean_text": "96.23",
+              "sd_text": "0.13"
+            },
+            {
+              "mean": 96.22,
+              "sample_sd": 0.13,
+              "mean_text": "96.22",
+              "sd_text": "0.13"
+            },
+            {
+              "mean": 96.22,
+              "sample_sd": 0.13,
+              "mean_text": "96.22",
+              "sd_text": "0.13"
+            },
+            {
+              "mean": 77.14,
+              "sample_sd": 0.65,
+              "mean_text": "77.14",
+              "sd_text": "0.65"
+            },
+            {
+              "mean": 77.14,
+              "sample_sd": 0.65,
+              "mean_text": "77.14",
+              "sd_text": "0.65"
+            },
+            {
+              "mean": 77.14,
+              "sample_sd": 0.65,
+              "mean_text": "77.14",
+              "sd_text": "0.65"
+            },
+            {
+              "mean": 77.14,
+              "sample_sd": 0.65,
+              "mean_text": "77.14",
+              "sd_text": "0.65"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "M14",
+            "Topology + visibility, no joint",
+            {
+              "mean": 96.04,
+              "sample_sd": 0.13,
+              "mean_text": "96.04",
+              "sd_text": "0.13"
+            },
+            {
+              "mean": 96.04,
+              "sample_sd": 0.13,
+              "mean_text": "96.04",
+              "sd_text": "0.13"
+            },
+            {
+              "mean": 96.03,
+              "sample_sd": 0.12,
+              "mean_text": "96.03",
+              "sd_text": "0.12"
+            },
+            {
+              "mean": 96.03,
+              "sample_sd": 0.12,
+              "mean_text": "96.03",
+              "sd_text": "0.12"
+            },
+            {
+              "mean": 78.13,
+              "sample_sd": 0.47,
+              "mean_text": "78.13",
+              "sd_text": "0.47"
+            },
+            {
+              "mean": 78.13,
+              "sample_sd": 0.47,
+              "mean_text": "78.13",
+              "sd_text": "0.47"
+            },
+            {
+              "mean": 78.13,
+              "sample_sd": 0.47,
+              "mean_text": "78.13",
+              "sd_text": "0.47"
+            },
+            {
+              "mean": 78.13,
+              "sample_sd": 0.47,
+              "mean_text": "78.13",
+              "sd_text": "0.47"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "tab:ablation_features",
+      "rows": [
+        {
+          "dataset": null,
+          "cells": [
+            "F00",
+            "FoV only (OV + IV)",
+            {
+              "mean": 94.07,
+              "sample_sd": 0.11,
+              "mean_text": "94.07",
+              "sd_text": "0.11"
+            },
+            {
+              "mean": 94.07,
+              "sample_sd": 0.11,
+              "mean_text": "94.07",
+              "sd_text": "0.11"
+            },
+            {
+              "mean": 94.07,
+              "sample_sd": 0.11,
+              "mean_text": "94.07",
+              "sd_text": "0.11"
+            },
+            {
+              "mean": 94.07,
+              "sample_sd": 0.11,
+              "mean_text": "94.07",
+              "sd_text": "0.11"
+            },
+            {
+              "mean": 71.13,
+              "sample_sd": 0.66,
+              "mean_text": "71.13",
+              "sd_text": "0.66"
+            },
+            {
+              "mean": 71.13,
+              "sample_sd": 0.66,
+              "mean_text": "71.13",
+              "sd_text": "0.66"
+            },
+            {
+              "mean": 71.13,
+              "sample_sd": 0.66,
+              "mean_text": "71.13",
+              "sd_text": "0.66"
+            },
+            {
+              "mean": 71.13,
+              "sample_sd": 0.66,
+              "mean_text": "71.13",
+              "sd_text": "0.66"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "F01",
+            "Local-frame UV only",
+            {
+              "mean": 91.36,
+              "sample_sd": 0.2,
+              "mean_text": "91.36",
+              "sd_text": "0.20"
+            },
+            {
+              "mean": 91.36,
+              "sample_sd": 0.2,
+              "mean_text": "91.36",
+              "sd_text": "0.20"
+            },
+            {
+              "mean": 91.36,
+              "sample_sd": 0.2,
+              "mean_text": "91.36",
+              "sd_text": "0.20"
+            },
+            {
+              "mean": 91.36,
+              "sample_sd": 0.2,
+              "mean_text": "91.36",
+              "sd_text": "0.20"
+            },
+            {
+              "mean": 57.15,
+              "sample_sd": 1.76,
+              "mean_text": "57.15",
+              "sd_text": "1.76"
+            },
+            {
+              "mean": 57.15,
+              "sample_sd": 1.76,
+              "mean_text": "57.15",
+              "sd_text": "1.76"
+            },
+            {
+              "mean": 57.15,
+              "sample_sd": 1.76,
+              "mean_text": "57.15",
+              "sd_text": "1.76"
+            },
+            {
+              "mean": 57.15,
+              "sample_sd": 1.76,
+              "mean_text": "57.15",
+              "sd_text": "1.76"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "F02",
+            "OV only",
+            {
+              "mean": 90.52,
+              "sample_sd": 0.27,
+              "mean_text": "90.52",
+              "sd_text": "0.27"
+            },
+            {
+              "mean": 90.52,
+              "sample_sd": 0.27,
+              "mean_text": "90.52",
+              "sd_text": "0.27"
+            },
+            {
+              "mean": 90.52,
+              "sample_sd": 0.27,
+              "mean_text": "90.52",
+              "sd_text": "0.27"
+            },
+            {
+              "mean": 90.52,
+              "sample_sd": 0.27,
+              "mean_text": "90.52",
+              "sd_text": "0.27"
+            },
+            {
+              "mean": 50.76,
+              "sample_sd": 0.63,
+              "mean_text": "50.76",
+              "sd_text": "0.63"
+            },
+            {
+              "mean": 50.76,
+              "sample_sd": 0.63,
+              "mean_text": "50.76",
+              "sd_text": "0.63"
+            },
+            {
+              "mean": 50.76,
+              "sample_sd": 0.63,
+              "mean_text": "50.76",
+              "sd_text": "0.63"
+            },
+            {
+              "mean": 50.76,
+              "sample_sd": 0.63,
+              "mean_text": "50.76",
+              "sd_text": "0.63"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "F03",
+            "IV only",
+            {
+              "mean": 88.38,
+              "sample_sd": 0.58,
+              "mean_text": "88.38",
+              "sd_text": "0.58"
+            },
+            {
+              "mean": 88.38,
+              "sample_sd": 0.58,
+              "mean_text": "88.38",
+              "sd_text": "0.58"
+            },
+            {
+              "mean": 88.38,
+              "sample_sd": 0.58,
+              "mean_text": "88.38",
+              "sd_text": "0.58"
+            },
+            {
+              "mean": 88.38,
+              "sample_sd": 0.58,
+              "mean_text": "88.38",
+              "sd_text": "0.58"
+            },
+            {
+              "mean": 65.51,
+              "sample_sd": 0.56,
+              "mean_text": "65.51",
+              "sd_text": "0.56"
+            },
+            {
+              "mean": 65.51,
+              "sample_sd": 0.56,
+              "mean_text": "65.51",
+              "sd_text": "0.56"
+            },
+            {
+              "mean": 65.51,
+              "sample_sd": 0.56,
+              "mean_text": "65.51",
+              "sd_text": "0.56"
+            },
+            {
+              "mean": 65.51,
+              "sample_sd": 0.56,
+              "mean_text": "65.51",
+              "sd_text": "0.56"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "F04",
+            "Analytic face attributes only",
+            {
+              "mean": 48.64,
+              "sample_sd": 1.22,
+              "mean_text": "48.64",
+              "sd_text": "1.22"
+            },
+            {
+              "mean": 48.64,
+              "sample_sd": 1.22,
+              "mean_text": "48.64",
+              "sd_text": "1.22"
+            },
+            {
+              "mean": 48.64,
+              "sample_sd": 1.22,
+              "mean_text": "48.64",
+              "sd_text": "1.22"
+            },
+            {
+              "mean": 48.64,
+              "sample_sd": 1.22,
+              "mean_text": "48.64",
+              "sd_text": "1.22"
+            },
+            {
+              "mean": 47.02,
+              "sample_sd": 0.75,
+              "mean_text": "47.02",
+              "sd_text": "0.75"
+            },
+            {
+              "mean": 47.02,
+              "sample_sd": 0.75,
+              "mean_text": "47.02",
+              "sd_text": "0.75"
+            },
+            {
+              "mean": 47.02,
+              "sample_sd": 0.75,
+              "mean_text": "47.02",
+              "sd_text": "0.75"
+            },
+            {
+              "mean": 47.02,
+              "sample_sd": 0.75,
+              "mean_text": "47.02",
+              "sd_text": "0.75"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "F05",
+            "Degree only",
+            {
+              "mean": 13.2,
+              "sample_sd": 0.8,
+              "mean_text": "13.20",
+              "sd_text": "0.80"
+            },
+            {
+              "mean": 13.2,
+              "sample_sd": 0.8,
+              "mean_text": "13.20",
+              "sd_text": "0.80"
+            },
+            {
+              "mean": 13.2,
+              "sample_sd": 0.8,
+              "mean_text": "13.20",
+              "sd_text": "0.80"
+            },
+            {
+              "mean": 13.2,
+              "sample_sd": 0.8,
+              "mean_text": "13.20",
+              "sd_text": "0.80"
+            },
+            {
+              "mean": 24.46,
+              "sample_sd": 1.69,
+              "mean_text": "24.46",
+              "sd_text": "1.69"
+            },
+            {
+              "mean": 24.46,
+              "sample_sd": 1.69,
+              "mean_text": "24.46",
+              "sd_text": "1.69"
+            },
+            {
+              "mean": 24.46,
+              "sample_sd": 1.69,
+              "mean_text": "24.46",
+              "sd_text": "1.69"
+            },
+            {
+              "mean": 24.46,
+              "sample_sd": 1.69,
+              "mean_text": "24.46",
+              "sd_text": "1.69"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "F06",
+            "UV + OV + IV + attributes",
+            {
+              "mean": 95.22,
+              "sample_sd": 0.12,
+              "mean_text": "95.22",
+              "sd_text": "0.12"
+            },
+            {
+              "mean": 95.22,
+              "sample_sd": 0.12,
+              "mean_text": "95.22",
+              "sd_text": "0.12"
+            },
+            {
+              "mean": 95.22,
+              "sample_sd": 0.12,
+              "mean_text": "95.22",
+              "sd_text": "0.12"
+            },
+            {
+              "mean": 95.22,
+              "sample_sd": 0.12,
+              "mean_text": "95.22",
+              "sd_text": "0.12"
+            },
+            {
+              "mean": 77.17,
+              "sample_sd": 0.88,
+              "mean_text": "77.17",
+              "sd_text": "0.88"
+            },
+            {
+              "mean": 77.17,
+              "sample_sd": 0.88,
+              "mean_text": "77.17",
+              "sd_text": "0.88"
+            },
+            {
+              "mean": 77.17,
+              "sample_sd": 0.88,
+              "mean_text": "77.17",
+              "sd_text": "0.88"
+            },
+            {
+              "mean": 77.17,
+              "sample_sd": 0.88,
+              "mean_text": "77.17",
+              "sd_text": "0.88"
+            }
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "M00",
+            "Full Gauge-BRep",
+            {
+              "mean": 96.29,
+              "sample_sd": 0.13,
+              "mean_text": "96.29",
+              "sd_text": "0.13"
+            },
+            {
+              "mean": 96.29,
+              "sample_sd": 0.13,
+              "mean_text": "96.29",
+              "sd_text": "0.13"
+            },
+            {
+              "mean": 96.29,
+              "sample_sd": 0.14,
+              "mean_text": "96.29",
+              "sd_text": "0.14"
+            },
+            {
+              "mean": 96.29,
+              "sample_sd": 0.14,
+              "mean_text": "96.29",
+              "sd_text": "0.14"
+            },
+            {
+              "mean": 77.91,
+              "sample_sd": 0.67,
+              "mean_text": "77.91",
+              "sd_text": "0.67"
+            },
+            {
+              "mean": 77.91,
+              "sample_sd": 0.67,
+              "mean_text": "77.91",
+              "sd_text": "0.67"
+            },
+            {
+              "mean": 77.91,
+              "sample_sd": 0.67,
+              "mean_text": "77.91",
+              "sd_text": "0.67"
+            },
+            {
+              "mean": 77.91,
+              "sample_sd": 0.67,
+              "mean_text": "77.91",
+              "sd_text": "0.67"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "tab:ablation_resolution",
+      "rows": [
+        {
+          "dataset": "SolidLetters",
+          "cells": [
+            "F00",
+            "6 x 12",
+            "144",
+            {
+              "mean": 94.07,
+              "sample_sd": 0.11,
+              "mean_text": "94.07",
+              "sd_text": "0.11"
+            },
+            "0.640",
+            "7.16",
+            "27.5"
+          ]
+        },
+        {
+          "dataset": "SolidLetters",
+          "cells": [
+            "R01",
+            "4 x 8",
+            "64",
+            {
+              "mean": 93.59,
+              "sample_sd": 0.1,
+              "mean_text": "93.59",
+              "sd_text": "0.10"
+            },
+            "0.599",
+            "6.80",
+            "27.1"
+          ]
+        },
+        {
+          "dataset": "SolidLetters",
+          "cells": [
+            "R02",
+            "2 x 4",
+            "16",
+            {
+              "mean": 91.46,
+              "sample_sd": 0.22,
+              "mean_text": "91.46",
+              "sd_text": "0.22"
+            },
+            "0.588",
+            "6.64",
+            "32.3"
+          ]
+        },
+        {
+          "dataset": "SolidLetters",
+          "cells": [
+            "R03",
+            "1 x 4",
+            "8",
+            {
+              "mean": 87.67,
+              "sample_sd": 0.33,
+              "mean_text": "87.67",
+              "sd_text": "0.33"
+            },
+            "0.572",
+            "6.82",
+            "37.8"
+          ]
+        },
+        {
+          "dataset": "SolidLetters",
+          "cells": [
+            "R04",
+            "1 x 1",
+            "2",
+            {
+              "mean": 65.36,
+              "sample_sd": 1.7,
+              "mean_text": "65.36",
+              "sd_text": "1.70"
+            },
+            "0.563",
+            "6.83",
+            "43.3"
+          ]
+        },
+        {
+          "dataset": "Fusion360 Gallery",
+          "cells": [
+            "F00",
+            "6 x 12",
+            "144",
+            {
+              "mean": 71.13,
+              "sample_sd": 0.66,
+              "mean_text": "71.13",
+              "sd_text": "0.66"
+            },
+            "0.757",
+            "5.85",
+            "28.0"
+          ]
+        },
+        {
+          "dataset": "Fusion360 Gallery",
+          "cells": [
+            "R01",
+            "4 x 8",
+            "64",
+            {
+              "mean": 70.25,
+              "sample_sd": 0.67,
+              "mean_text": "70.25",
+              "sd_text": "0.67"
+            },
+            "0.416",
+            "5.79",
+            "26.7"
+          ]
+        },
+        {
+          "dataset": "Fusion360 Gallery",
+          "cells": [
+            "R02",
+            "2 x 4",
+            "16",
+            {
+              "mean": 65.54,
+              "sample_sd": 0.91,
+              "mean_text": "65.54",
+              "sd_text": "0.91"
+            },
+            "0.201",
+            "6.48",
+            "30.3"
+          ]
+        },
+        {
+          "dataset": "Fusion360 Gallery",
+          "cells": [
+            "R03",
+            "1 x 4",
+            "8",
+            {
+              "mean": 59.23,
+              "sample_sd": 0.65,
+              "mean_text": "59.23",
+              "sd_text": "0.65"
+            },
+            "0.183",
+            "5.76",
+            "35.8"
+          ]
+        },
+        {
+          "dataset": "Fusion360 Gallery",
+          "cells": [
+            "R04",
+            "1 x 1",
+            "2",
+            {
+              "mean": 48.3,
+              "sample_sd": 0.69,
+              "mean_text": "48.30",
+              "sd_text": "0.69"
+            },
+            "0.139",
+            "5.66",
+            "41.3"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "tab:ablation_numerical",
+      "rows": [
+        {
+          "dataset": null,
+          "cells": [
+            "D_4",
+            "0.00",
+            "7.25 x 10^-5",
+            "0.00",
+            "8.11 x 10^-6"
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "SO(3)",
+            "0.00",
+            "1.07 x 10^-4",
+            "0.00",
+            "7.09 x 10^-2"
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "Mixed",
+            "0.00",
+            "1.11 x 10^-4",
+            "0.00",
+            "2.47 x 10^-2"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "tab:inference_cost",
+      "rows": [
+        {
+          "dataset": null,
+          "cells": [
+            "M00",
+            "13.86",
+            "1002",
+            "11.21",
+            "1123"
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "M01",
+            "10.86",
+            "1450",
+            "9.19",
+            "1370"
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "M08",
+            "10.09",
+            "1338",
+            "7.95",
+            "1503"
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "F00",
+            "6.33",
+            "2624",
+            "5.46",
+            "2482"
+          ]
+        },
+        {
+          "dataset": null,
+          "cells": [
+            "F06",
+            "8.70",
+            "1637",
+            "7.34",
+            "1645"
+          ]
+        }
+      ]
+    }
+  ]
+}

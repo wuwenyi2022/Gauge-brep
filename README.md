@@ -58,6 +58,8 @@ The synthetic graphs in `checks/verify_core.py` test execution and invariance; t
 
 ## Reproducibility and provenance
 
+Aggregate numerical data for the manuscript tables and plots are available in [`results/`](results/README.md), with the reporting precision and aggregation conventions documented there. Original benchmark sources are linked in [`DATASETS.md`](DATASETS.md).
+
 The network files are preserved from the extracted final implementation. `config/final_model.json` records the architecture and source hashes. The source hash for the audited model classes is `3ea7d69ca3d59fcb678bc64b85f793fd16e9a0b741a1df630341eca910aa072f`; the relation-transformer hash is `5b0ab437fe0eca87203563e3bc7dd28db0c3271b7cb6222d020c76ec99c6eb92`.
 
 The paper is in preparation; no journal acceptance or publication DOI is claimed here. When citing this implementation, use the manuscript title and authors in `CITATION.cff`.
